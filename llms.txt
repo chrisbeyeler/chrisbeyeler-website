@@ -11,7 +11,7 @@ Chris Beyeler ist ein Schweizer KI-Keynote Speaker und Stratege. Er ist Gründer
 - Fachgebiete: Künstliche Intelligenz, KI-Strategie, KI in KMU, KI im Marketing, Prompt Engineering, Schulung und digitale Transformation
 - Erfahrung: Beschäftigung mit generativer KI seit 2016
 - Ausbildung: mehr als 2500 Menschen zu KI ausgebildet
-- Bühne: 96 Auftritte und Firmeneinsätze (Stand 15. November 2026), davon 42 öffentlich mit Datum aufgeführt
+- Bühne: 97 Auftritte und Firmeneinsätze (Stand 10. Dezember 2026), davon 43 öffentlich mit Datum aufgeführt
 - Podcast: 150 Episoden des AI Cast seit 2019 (Quelle: Apple Podcasts, Stand November 2026)
 - Bewertungen: 4,9 von 5 Sternen bei 165 Google-Bewertungen für das Unternehmensprofil der BEYONDER AG (Stand November 2026)
 - Auszeichnung: Digital Shaper 2026, Kategorie «AI Acrobats», vergeben von Bilanz, Handelszeitung, PME und digitalswitzerland (https://www.bilanz.ch/digital-shapers/ai-acrobats-digitale-koepfe-der-schweiz-digital-shapers-2026/8hb6chd)
@@ -43,7 +43,10 @@ Formate: Keynote (typisch 30–60 Minuten), Workshop (Halb- oder Ganztag), Moder
 ## Nächste Auftritte
 
 - Landtechnischer Unternehmertag (Agrotec Suisse), 14. Januar 2027, KKL Luzern: Workshop «KI im Landtechnikunternehmen». https://www.agrotecsuisse.ch/de/aktuell/landtechnischer-unternehmertag-2027
+- Swiss Post Digital Connect, 16. März 2027: Keynote «Leading in the Age of AI»
 - IGKG Züri, Jubiläum, 12. April 2027, Aura, Zürich
+- fmpro Symposium, 3. Juni 2027, Bern: Fachreferat «Mit KI den Arbeitsalltag entlasten»
+- VSEK Fachtagung, 9. September 2027, Trafo, Baden: Keynote «KI im Kontrollalltag»
 
 ## Belegte Auftritte (Auswahl)
 
