@@ -185,7 +185,8 @@ async function sendMessage() {
 
             clearTimeout(timeoutId);
 
-            if (!response.ok) throw new Error('API error');
+            // 413 und 429 bringen eine eigene Antwort mit (zu lang, zu schnell)
+            if (!response.ok && response.status !== 413 && response.status !== 429) throw new Error('API error');
 
             const data = await response.json();
             const reply = data.reply || findFAQAnswer(text);
@@ -221,11 +222,25 @@ function addTypingIndicator() {
     return msg;
 }
 
+// Bot-Antworten kommen von einem Sprachmodell: zuerst alles HTML maskieren,
+// dann nur wenige Markdown-Auszeichnungen und Links auf https: oder mailto: zulassen.
+function escapeHTML(text) {
+    return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
 function renderMarkdown(text) {
-    return text
+    return escapeHTML(text)
         .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
         .replace(/\*(.+?)\*/g, '<em>$1</em>')
-        .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+        .replace(/\[([^\]]+?)\]\(([^)\s]+?)\)/g, (match, label, url) =>
+            /^(https:\/\/|mailto:)/i.test(url)
+                ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + '</a>'
+                : label)
         .replace(/`(.+?)`/g, '<code>$1</code>');
 }
 
@@ -355,7 +370,8 @@ document.addEventListener('keydown', (e) => {
                     signal: controller.signal
                 });
                 clearTimeout(timeoutId);
-                if (!response.ok) throw new Error('API error');
+                // 413 und 429 bringen eine eigene Antwort mit (zu lang, zu schnell)
+                if (!response.ok && response.status !== 413 && response.status !== 429) throw new Error('API error');
                 const data = await response.json();
                 const reply = data.reply || findFAQAnswer(text);
                 typingEl.remove();

@@ -8,3 +8,12 @@ mode = "smart"
 
 [vars]
 # Der Schluessel GOOGLE_API_KEY liegt als Secret bei Cloudflare (npx wrangler secret put GOOGLE_API_KEY) und bleibt beim Ausrollen erhalten
+
+# Rate-Limit: hoechstens 20 Chat-Anfragen pro Minute und IP
+[[ratelimits]]
+name = "CHAT_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60
