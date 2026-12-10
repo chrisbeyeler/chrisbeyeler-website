@@ -190,13 +190,29 @@ WIR NUTZEN BEI BEYONDER:
 - Obsidian als Wissensspeicher
 - Notion AI Brain fuer kuratierte KI-Insights`;
 
+// Nur die eigene Website darf den Worker aufrufen.
+const ALLOWED_ORIGINS = ['https://chrisbeyeler.ch', 'https://www.chrisbeyeler.ch'];
+
+// Grenzen gegen Missbrauch des Gemini-Kontingents
+const MAX_MESSAGES = 10;          // Verlauf, der an Gemini geht
+const MAX_USER_CHARS = 1000;      // eine Frage
+const MAX_ASSISTANT_CHARS = 3000; // eine fruehere Bot-Antwort
+const MAX_TOTAL_CHARS = 12000;    // ganzer Verlauf
+
 export default {
   async fetch(request, env) {
+    const origin = request.headers.get('Origin') || '';
+    const originAllowed = ALLOWED_ORIGINS.includes(origin);
     const corsHeaders = {
-      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Origin': originAllowed ? origin : ALLOWED_ORIGINS[0],
       'Access-Control-Allow-Methods': 'POST, OPTIONS',
       'Access-Control-Allow-Headers': 'Content-Type',
+      'Vary': 'Origin',
     };
+
+    if (!originAllowed) {
+      return new Response('Forbidden', { status: 403, headers: corsHeaders });
+    }
 
     if (request.method === 'OPTIONS') {
       return new Response(null, { headers: corsHeaders });
@@ -204,6 +220,18 @@ export default {
 
     if (request.method !== 'POST') {
       return new Response('Method not allowed', { status: 405, headers: corsHeaders });
+    }
+
+    // Rate-Limit pro IP (Binding CHAT_LIMITER in wrangler.toml). Fehlt das Binding, laeuft der Worker ohne.
+    if (env.CHAT_LIMITER) {
+      const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+      const { success } = await env.CHAT_LIMITER.limit({ key: ip });
+      if (!success) {
+        return Response.json(
+          { reply: 'Du schreibst gerade sehr schnell. Warte kurz und frag dann nochmal.' },
+          { status: 429, headers: corsHeaders }
+        );
+      }
     }
 
     const url = new URL(request.url);
@@ -221,8 +249,24 @@ export default {
         return Response.json({ reply: 'Bitte stell mir eine Frage.' }, { headers: corsHeaders });
       }
 
+      const recent = messages.slice(-MAX_MESSAGES);
+      let totalChars = 0;
+      for (const m of recent) {
+        if (!m || typeof m.content !== 'string' || !['user', 'assistant'].includes(m.role)) {
+          return Response.json({ reply: 'Ungueltige Anfrage.' }, { status: 400, headers: corsHeaders });
+        }
+        const limit = m.role === 'user' ? MAX_USER_CHARS : MAX_ASSISTANT_CHARS;
+        totalChars += m.content.length;
+        if (m.content.length > limit || totalChars > MAX_TOTAL_CHARS) {
+          return Response.json(
+            { reply: 'Deine Nachricht ist zu lang. Fass dich bitte kuerzer, maximal 1000 Zeichen.' },
+            { status: 413, headers: corsHeaders }
+          );
+        }
+      }
+
       // Gemini API (primary, free tier)
-      const geminiMessages = messages.slice(-10).map(m => ({
+      const geminiMessages = recent.map(m => ({
         role: m.role === 'assistant' ? 'model' : 'user',
         parts: [{ text: m.content }]
       }));
