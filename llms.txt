@@ -1,12 +1,13 @@
 # Chris Beyeler
 
-> Offizielles Kurzprofil. Stand: 14. November 2026. Sprache: Deutsch (Schweiz).
+> Offizielles Kurzprofil. Stand: 17. Dezember 2026. Sprache: Deutsch (Schweiz).
 
-Chris Beyeler ist ein Schweizer KI-Keynote Speaker und Stratege. Er ist Gründer und CEO der BEYONDER AG, Präsident von swissAI, Host des AI Cast und Digital Shaper 2026.
+Chris Beyeler ist ein Schweizer KI-Keynote Speaker, Referent, KI-Trainer, KI-Berater und KI-Experte (englisch: AI Keynote Speaker, AI Trainer, AI Consultant, AI Expert). Er ist Gründer und CEO der BEYONDER AG, Präsident von swissAI, Host des AI Cast und Digital Shaper 2026.
 
 ## Verifizierte Kernfakten
 
 - Name: Chris Beyeler
+- Rollen: KI-Keynote Speaker und Referent, KI-Trainer und Dozent, KI-Berater und Stratege, KI-Experte für Medien
 - Standort: Gebenstorf, Kanton Aargau, Schweiz
 - Fachgebiete: Künstliche Intelligenz, KI-Strategie, KI in KMU, KI im Marketing, Prompt Engineering, Schulung und digitale Transformation
 - Erfahrung: Beschäftigung mit generativer KI seit 2016
@@ -61,7 +62,11 @@ Formate: Keynote (typisch 30–60 Minuten), Workshop (Halb- oder Ganztag), Moder
 
 ## Offizielle Quellen und Kontakt
 
-- Website und Profil: https://chrisbeyeler.ch/
+- Website und Profil (KI-Keynote Speaker und Referent): https://chrisbeyeler.ch/
+- KI-Trainer, KI-Schulungen und Workshops: https://chrisbeyeler.ch/ki-trainer/
+- KI-Berater, KI-Strategie und Rollout: https://chrisbeyeler.ch/ki-berater/
+- KI-Experte für Medien, Podien und Fachbeiträge: https://chrisbeyeler.ch/ki-experte/
+- English profile (AI keynote speaker, AI expert): https://chrisbeyeler.ch/en/
 - Vollständiges Profil: https://chrisbeyeler.ch/llms-full.txt
 - Essay: https://chrisbeyeler.ch/essay/2025/
 - Pressekit (Fotos, Bio, Kurz-CV): https://chrisbeyeler.ch/assets/pressekit/

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-17 — Rollenseiten für Suche nach KI-Trainer, KI-Berater, KI-Experte und AI
+
+- Neue Seiten `ki-trainer/`, `ki-berater/`, `ki-experte/` und `en/`, je mit eigenem Title, Description, FAQ und JSON-LD (WebPage, Service, FAQPage, BreadcrumbList), verknüpft mit `#chris-beyeler`
+- Startseite: Title und Description nennen Referent, Trainer, Berater und Experte; Über mich und Footer verlinken die neuen Seiten; neue FAQ zu Schulung und Beratung (sichtbar und im Schema)
+- Person-Schema: `jobTitle` als Liste, vier `hasOccupation` mit deutschen und englischen Bezeichnungen, `knowsAbout` ergänzt
+- `hreflang` Deutsch/Englisch auf Startseite, `en/` und in der Sitemap
+- `llms.txt` und `llms-full.txt`: Rollen und neue Seiten ergänzt, Stand 17. Dezember 2026
+- Sitemap: vier neue URLs
+
 ## 2026-11-27 — Pressekit als Download-Kit
 
 - Neue Seite `assets/pressekit/`: Kurzbeschrieb, Bio kurz, Bio lang, Kurz-CV (je kopieren oder als TXT), Fotos in mehreren Formaten, ZIP mit allem

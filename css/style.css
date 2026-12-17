@@ -1400,6 +1400,21 @@ body::before {
 .legal-content li { margin-bottom: var(--sp-2); }
 .legal-note { margin-top: var(--sp-7); padding: var(--sp-5); border: 1px solid var(--c-line); color: var(--c-text-3); font-size: var(--fs-small); }
 
+/* ===== Rollenseiten (KI-Trainer, KI-Berater, KI-Experte, English): Lesespalte wie Impressum ===== */
+.role-page .legal-content h1 { margin-bottom: var(--sp-5); }
+.role-lead { font-size: 1.1875rem; line-height: 1.5; color: var(--c-text); }
+.role-facts { display: grid; gap: var(--sp-3); margin: var(--sp-6) 0; padding: var(--sp-5); border: 1px solid var(--c-line); background: var(--c-surface); }
+.role-facts div { display: grid; gap: var(--sp-1); }
+.role-facts dt { font-size: var(--fs-label); font-weight: 600; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--c-support); }
+.role-facts dd { margin: 0; }
+@media (min-width: 40rem) { .role-facts div { grid-template-columns: 11rem 1fr; gap: var(--sp-4); } }
+.role-cta { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin: var(--sp-6) 0; }
+.role-page details { border-top: 1px solid var(--c-line); padding: var(--sp-4) 0; max-width: 62ch; }
+.role-page summary { cursor: pointer; font-weight: 700; min-height: 2.75rem; display: flex; align-items: center; }
+.role-page details p { margin: var(--sp-3) 0 0; }
+.role-related { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); margin-top: var(--sp-7); padding-top: var(--sp-5); border-top: 1px solid var(--c-line); font-size: var(--fs-small); }
+.role-related a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--c-text); text-decoration-color: var(--c-accent); text-underline-offset: 0.3em; }
+
 /* ===== Scrollytelling: Fortschritt --p (0 bis 1) kommt aus js/main.js ===== */
 .progress { position: fixed; z-index: 101; left: 0; top: 0; width: 100%; height: 3px; background: var(--c-accent-fill); transform: scaleX(0); transform-origin: left; pointer-events: none; }
 @media (prefers-reduced-motion: no-preference) {
