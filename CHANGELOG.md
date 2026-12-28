@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-28 — Neues Essay 2026: «Schütze, was du gestaltest»
+
+- Neue Seite `essay/2026/` im Design der Website: 8 Kapitel, rund 2300 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
+- Entwicklung zum Essay 2025: Jedes Kapitel stellt einen Satz von 2025 der Lage Ende 2026 gegenüber, dazu eine Vergleichstabelle (bleibt, verschärft, korrigiert)
+- `essay/` leitet neu auf `essay/2026/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
+- Startseite: Essay-Sektion mit neuem Teaser. Die unbelegte Zahl «40 %» ist entfernt
+- Sitemap, `llms.txt`, `llms-full.txt`, Chatbot-Antwort und Worker-Prompt ergänzt. Der Worker muss separat ausgerollt werden
+- Belege zu allen Zahlen in `docs/audit/belege.md`, Abschnitt 7
+
 ## 2026-12-17 — Rollenseiten für Suche nach KI-Trainer, KI-Berater, KI-Experte und AI
 
 - Neue Seiten `ki-trainer/`, `ki-berater/`, `ki-experte/` und `en/`, je mit eigenem Title, Description, FAQ und JSON-LD (WebPage, Service, FAQPage, BreadcrumbList), verknüpft mit `#chris-beyeler`

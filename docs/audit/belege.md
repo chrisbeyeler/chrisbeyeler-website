@@ -61,7 +61,7 @@ Ohne diese Angaben bleibt die Seite an den genannten Stellen schwächer als mög
 | 8 | **Bestätigung «165 Google-Bewertungen»** und ob das Firmenprofil auf der Speaker-Seite stehen soll | Zahl stammt aus der Recherche |
 | 9 | **ProvenExpert:** aktuelle Note mit öffentlichem Link, oder es bleibt weg | – |
 | 10 | **Podcast-Zahlen** 1000 Abonnements, 900 Publikum pro Folge, 8000 Reichweite: Quelle und Stand | Stehen unbelegt in der Podcast-Sektion |
-| 11 | **Essay:** «KMU, die mit KI ihre Prozesse um 40 % beschleunigen»: Quelle oder Umformulierung | Zahl ohne Beleg |
+| 11 | ~~Essay: «KMU, die mit KI ihre Prozesse um 40 % beschleunigen»~~ | **Erledigt am 28.12.2026:** Satz mit dem neuen Teaser entfernt |
 | 12 | **Lehre:** Ist die Tätigkeit an MAZ, SIB und zB. aktuell oder früher? Für SIB wurde kein Beleg gefunden. | Kurzprofil und Schema |
 | 13 | **«Dachverband»:** swissai.ch nennt sich «Anwenderverband für Künstliche Intelligenz». Welche Bezeichnung gilt? | Über mich, FAQ, Schema, llms.txt |
 | 14 | **«Gründer»:** Laut Handelsregister übernahm Chris 2019 die 2013 eingetragene Talent Sourcing GmbH und benannte sie um. Ist «gegründet 2019» so gewollt? | Kurzprofil, Schema |
@@ -139,3 +139,25 @@ Nicht mitgezählt:
 11 Einträge der Seite fehlen im Kalender (2026: 7, 2025: 1, früher: 3). Sie stammen aus der Liste des Auftraggebers vom 14.11.2026 und aus Veranstalter-Quellen.
 
 **Bestätigt am 15. November 2026:** Der Auftraggeber hat die Zahlen und die Zuordnung der 54 nicht einzeln aufgeführten Einsätze bestätigt. Der Beleg (eigener Kalender) reicht ihm aus.
+
+## 7. Belege zum Essay 2026 (Stand 28. Dezember 2026)
+
+| Aussage | Quelle |
+|---|---|
+| 149 Pflichtmeldungen im Dezember, Höchststand, Angriffe grösstenteils mit KI-Agenten | BACS, 24.12.2026: https://www.bacs.admin.ch/de/26-bedrohung-festtage-de |
+| Bisher rund 40 Meldungen pro Monat, November 82; 132 neue Schwachstellen pro Tag 2025, 325 im Jahr 2026; eigene, vom Internet abgeschottete KI-Systeme des BACS | BACS, 16.12.2026: https://www.bacs.admin.ch/de/newnsb/e49tO-t4z6Nk |
+| Erste bestätigte Angriffe mit KI-Agenten in der Schweiz | BACS, 24.11.2026: https://www.bacs.admin.ch/de/26-ki-agenten-1-de |
+| «Grundsätzlicher Wandel», Werkzeuge gratis und quelloffen, Fall DIVD, 13 Empfehlungen nach Priorität (KI-Abwehr an 11. Stelle), Köder, «vorwiegend grosse Unternehmen, Behörden sowie deren IT-Dienstleister» | BACS-Bericht vom 16.12.2026 (PDF, verlinkt im Essay) |
+| Zitate Florian Schütz, KI vermehrt zur Verteidigung | SRF (zwei Beiträge, verlinkt im Essay) |
+| Nur jedes fünfte Schweizer Unternehmen nutzt KI-gestützte Sicherheitsfunktionen | Umfrage von Cisco, zitiert bei SRF. Die Umfrage selbst wurde nicht eingesehen |
+| Università della Svizzera italiana: rund 8'000 Nutzende | SwissCybersecurity.net, 2.12.2026 |
+| Vaudoise, Aleno | Watson, laufende Übersicht Dezember 2026 |
+| Arup: 25,6 Mio. US-Dollar, 15 Überweisungen | Fortune, 17.5.2024 |
+| PocketOS: Datenbank und Sicherungen in neun Sekunden gelöscht, später wiederhergestellt | heise (Löschung), Tom's Hardware (Wiederherstellung) |
+| Rund 9'100 manipulierte Skills | JFrog, zitiert bei The Decoder |
+| 20'000 bis 30'000 zusätzliche Arbeitslose durch KI | Arbeitspapier KOF und Universität Zürich, zitiert bei SRF, vorläufig |
+| «Cyberangriffe» kommt im Essay 2025 einmal vor | Eigene Zählung in `essay/2025/index.html` |
+
+Eigene Angabe des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten nach dem Kontoumzug (Dezember 2026), Einsatz von KI bei Posteingang und Buchhaltung, Erwartung eines KI-Winters.
+
+Bekannte Fehler im Essay 2025, bisher nicht geändert: «15,7 Mrd. USD» zum Wirtschaftspotenzial müsste nach PwC 15,7 Billionen heissen; der Schluss nennt noch «Präsident KImpact».

@@ -136,9 +136,14 @@ Meine Zitate:
 - "KI bleibt ein Werkzeug, kein fuehlendes Wesen."
 - "Nicht KI ersetzt euch, sondern die Menschen, die sie nutzen."
 
-=== MEIN ESSAY ===
+=== MEINE ESSAYS ===
 
-"Gestalte deine Zukunft mit KI", ein Manifest fuer bewussten KI-Umgang.
+"Schuetze, was du gestaltest" (28. Dezember 2026), die Fortsetzung des ersten Essays.
+Kernbotschaft: Hackerangriffe laufen jetzt mit KI-Agenten. Wehren kann sich, wer versteht, wie sie arbeiten.
+Empfehlungen: Updates und Anmeldung in zwei Schritten zuerst, Rueckruf und Codewort gegen Deepfakes, wenige Rechte fuer eigene Agenten, Notfallplan auf Papier.
+Volltext: chrisbeyeler.ch/essay/2026/
+
+"Gestalte deine Zukunft mit KI" (2025), ein Manifest fuer bewussten KI-Umgang.
 Kernbotschaft: Nicht Angst, nicht blinder Hype, sondern kritisches Denken und aktives Handeln.
 Volltext: chrisbeyeler.ch/essay/2025/
 
