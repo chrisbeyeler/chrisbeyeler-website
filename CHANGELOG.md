@@ -2,9 +2,11 @@
 
 ## 2026-12-28 — Neues Essay 2027: «Schütze, was du gestaltest»
 
-- Neue Seite `essay/2027/` im Design der Website: 9 Kapitel, rund 2800 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
-- Entwicklung zum Essay 2025: Jedes Kapitel stellt einen Satz von 2025 der Lage Ende 2026 gegenüber, dazu eine Vergleichstabelle (bleibt, verschärft, neu, korrigiert)
-- Kapitel 7 «Eine Woche ohne Netz»: persönliche Prognose zum digitalen Shutdown, Notvorrat und Bargeld nach den Empfehlungen des Bundes
+- Neue Seite `essay/2027/` im Design der Website: 10 Kapitel, rund 2700 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
+- Aufbau als Entwicklung: 2022 staunen, 2025 ausprobieren, 2026 abgeben, 2027 entscheiden. Dazu Weggrafik, Balkengrafik zur Zeit zwischen Update und Angriff und eine Tabelle «2025 dachte ich, 2026 lernte ich, 2027 heisst das»
+- Souveränität neu definiert: verstehen und darum selbst entscheiden können
+- Quellen breiter abgestützt: Universität Zürich, Google Mandiant, Anthropic, OpenAI, Hugging Face, METR, Mobiliar-Studie
+- Kapitel «Vorsorgen: Eine Woche ohne Netz»: persönliche Prognose zum digitalen Shutdown, Notvorrat und Bargeld nach den Empfehlungen des Bundes
 - `essay/` leitet neu auf `essay/2027/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
 - Essay 2025 korrigiert: Wirtschaftspotenzial 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher KImpact)
 - Startseite: Essay-Sektion mit neuem Teaser. Die unbelegte Zahl «40 %» ist entfernt

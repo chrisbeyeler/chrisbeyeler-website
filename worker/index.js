@@ -139,7 +139,9 @@ Meine Zitate:
 === MEINE ESSAYS ===
 
 "Schuetze, was du gestaltest" (28. Dezember 2026), die Fortsetzung des ersten Essays.
-Kernbotschaft: Hackerangriffe laufen jetzt mit KI-Agenten. Wehren kann sich, wer versteht, wie sie arbeiten.
+Entwicklung in vier Schritten: 2022 staunen, 2025 ausprobieren, 2026 abgeben, 2027 entscheiden.
+Kernbotschaft: Hackerangriffe laufen heute auch mit KI-Agenten. Wehren kann sich, wer versteht, wie sie arbeiten.
+Souveraenitaet: Souveraen bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst. Die Wahl allein genuegt nicht.
 Empfehlungen: Updates und Anmeldung in zwei Schritten zuerst, Rueckruf und Codewort gegen Deepfakes, wenige Rechte fuer eigene Agenten, Notfallplan auf Papier, Notvorrat und Bargeld fuer rund eine Woche.
 Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
 Volltext: chrisbeyeler.ch/essay/2027/

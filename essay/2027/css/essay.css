@@ -60,51 +60,53 @@
 .e27-text .e27-no { font-size: var(--fs-label); font-weight: 600; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--c-text-3); margin-bottom: var(--sp-3); }
 .e27-chapter h2 { font-size: clamp(2.125rem, 1.45rem + 2.9vw, 3.75rem); line-height: 1; }
 
-/* Gegenüberstellung: links der Satz von 2025, rechts die Entwicklung 2026 */
-.e27-shift { display: grid; margin: var(--sp-6) 0; }
-.e27-shift > div { padding: var(--sp-5); display: flex; flex-direction: column; gap: var(--sp-3); }
-.e27-shift__then { background: #F0EEE9; color: #06120F; }
-.e27-shift__now { background: var(--e27-glow); color: #fff; }
-.e27-text .e27-shift__year { margin: 0; font-size: var(--fs-small); line-height: 1.4; font-weight: 600; }
-.e27-shift__then .e27-shift__year, .e27-shift__then a { color: #3C5049; }
-.e27-shift__then a { text-decoration-color: #0B6B58; }
-.e27-shift__then a:hover { color: #0B6B58; }
-.e27-text .e27-shift__line { margin: 0; font-size: 1.25rem; line-height: 1.35; text-wrap: balance; }
-.e27-shift__now .e27-shift__line { font-weight: 600; }
-@media (min-width: 42rem) { .e27-shift { grid-template-columns: 1fr 1fr; } .e27-shift > div { min-height: 11rem; } }
+/* Der Weg in vier Schritten: Liste auf dem Handy, Zeile ab 42rem */
+.e27-text .e27-path { max-width: none; margin-top: var(--sp-7); padding: var(--sp-5); background: var(--e27-glow); color: #fff; }
+.e27-path li { position: relative; display: grid; gap: var(--sp-1); padding: 0 0 var(--sp-5) var(--sp-5); border-left: 2px solid rgba(255, 255, 255, 0.45); }
+.e27-text .e27-path li + li { margin-top: 0; }
+.e27-text .e27-path li:last-child { padding-bottom: 0; border-color: transparent; }
+.e27-path li::before { content: ''; position: absolute; left: -0.5rem; top: 0.35rem; width: 0.875rem; height: 0.875rem; border-radius: 50%; background: #fff; }
+.e27-path li:last-child::before { background: #C8F25A; }
+.e27-path b { font-size: var(--fs-small); line-height: 1.5; font-weight: 600; }
+.e27-path strong { font-size: 1.3125rem; line-height: 1.2; font-weight: 700; }
+.e27-path span { font-size: 1rem; line-height: 1.45; color: #E4ECF2; }
+@media (min-width: 42rem) {
+    .e27-text .e27-path { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .e27-path li { align-content: start; padding: var(--sp-5) var(--sp-3) 0 0; border-left: 0; border-top: 2px solid rgba(255, 255, 255, 0.45); }
+    .e27-path li::before { left: 0; top: -0.5rem; }
+}
 
-/* Balken: ein Farbton, Dezember hervorgehoben, Werte direkt beschriftet */
-.e27-chart { margin: var(--sp-6) 0; padding: var(--sp-5); background: var(--e27-glow); }
+/* Balken um den Tag des Updates: Tage danach nach rechts, Tage davor nach links in Akzentfarbe. 77 = 70 Tage plus Rand */
+.e27-chart { container-type: inline-size; margin: var(--sp-6) 0; padding: var(--sp-5); background: var(--e27-glow); }
 .e27-chart table { width: 100%; border-collapse: collapse; }
 .e27-chart caption { padding-bottom: var(--sp-5); max-width: 24ch; text-align: left; font-size: 1.375rem; line-height: 1.2; font-weight: 700; color: #fff; }
+.e27-chart tbody { --day: calc((100cqw - 6rem) / 70); position: relative; display: block; }
+.e27-chart tbody::before { content: ''; position: absolute; inset: 0 auto 0 calc(var(--day) * 7); width: 1px; background: rgba(255, 255, 255, 0.6); }
 .e27-chart tbody tr { display: block; }
 .e27-chart tbody tr + tr { margin-top: var(--sp-4); }
-.e27-chart tbody th { display: block; padding: 0 0 var(--sp-1); text-align: left; font-weight: 500; font-size: 1rem; color: #E4ECF2; }
-.e27-chart tbody td { display: flex; align-items: center; gap: var(--sp-3); padding: 0; }
+.e27-chart tbody th { display: block; padding: 0 0 var(--sp-1) calc(var(--day) * 7 + 0.75rem); text-align: left; font-weight: 500; font-size: 1rem; color: #E4ECF2; }
+.e27-chart tbody td { display: flex; align-items: center; gap: var(--sp-3); padding: 0 0 0 calc(var(--day) * 7); }
+.e27-chart tbody td.e27-minus { padding-left: 0; }
 .e27-chart b { color: #fff; font-weight: 700; font-size: 1.25rem; line-height: 1.2; white-space: nowrap; }
-.e27-bar { display: block; height: 1.25rem; width: calc((100% - 6rem) * var(--v) / 149); background: #7FA89E; border-radius: 0 4px 4px 0; }
-.e27-bar--peak { background: #C8F25A; }
+.e27-bar { display: block; height: 1.25rem; flex: none; width: calc(var(--day) * var(--v)); background: #7FA89E; border-radius: 0 4px 4px 0; }
+.e27-bar--peak { background: #C8F25A; border-radius: 4px 0 0 4px; }
 .e27-text .e27-chart figcaption { margin-top: var(--sp-5); font-size: var(--fs-small); line-height: 1.5; color: #D3DDE6; }
 .e27-chart figcaption a { color: #fff; }
 
-/* Vergleichstabelle, auf dem Handy als Karten */
+/* Entwicklung 2025 bis 2027, auf dem Handy als Karten */
 .e27-table { width: 100%; margin-top: var(--sp-7); border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
 .e27-table caption { padding-bottom: var(--sp-4); text-align: left; font-size: 1.3125rem; font-weight: 700; color: var(--c-text); }
 .e27-table th, .e27-table td { padding: var(--sp-3) var(--sp-4) var(--sp-3) 0; text-align: left; vertical-align: top; border-top: 1px solid var(--c-line); }
 .e27-table thead th { border-top: 0; font-size: var(--fs-small); font-weight: 600; color: var(--c-text-3); }
 .e27-table tbody th { color: var(--c-text); font-weight: 650; }
-.e27-table td:nth-child(3) { color: var(--c-text); }
-.e27-tag { display: inline-block; padding: 0.15em 0.55em; border: 1px solid var(--c-line-strong); font-size: var(--fs-small); line-height: 1.4; color: var(--c-text); white-space: nowrap; }
-.e27-tag--more { background: #C8F25A; border-color: #C8F25A; color: #06120F; font-weight: 600; }
-.e27-tag--fix { background: #F0EEE9; border-color: #F0EEE9; color: #06120F; font-weight: 600; }
+.e27-table td:last-child { color: var(--c-text); font-weight: 600; }
 @media (max-width: 41.99rem) {
     .e27-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
     .e27-table, .e27-table caption, .e27-table tbody { display: block; }
-    .e27-table tr { display: grid; grid-template-columns: 1fr auto; gap: var(--sp-1) var(--sp-3); padding-block: var(--sp-4); border-top: 1px solid var(--c-line); }
+    .e27-table tr { display: grid; gap: var(--sp-1) var(--sp-3); padding-block: var(--sp-4); border-top: 1px solid var(--c-line); }
     .e27-table th, .e27-table td { padding: 0; border: 0; }
-    .e27-table td[data-l] { grid-column: 1 / -1; display: grid; grid-template-columns: 3rem 1fr; }
+    .e27-table td[data-l] { display: grid; grid-template-columns: 3rem 1fr; }
     .e27-table td[data-l]::before { content: attr(data-l); color: var(--c-text-3); }
-    .e27-table td:last-child { grid-column: 2; grid-row: 1; }
 }
 
 /* Wochenplan */
@@ -119,7 +121,7 @@
 .e27-prompt .btn { margin-top: var(--sp-5); color: #06120F; border-color: rgba(6, 18, 15, 0.5); }
 .e27-prompt .btn:hover { color: #F0EEE9; border-color: #06120F; }
 .e27-prompt .btn::before { background: #06120F; }
-.e27-prompt :focus-visible, .e27-shift__then :focus-visible { outline-color: #06120F; }
+.e27-prompt :focus-visible { outline-color: #06120F; }
 
 .e27-cta { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-top: var(--sp-6); }
 .e27-text .e27-by { margin-top: var(--sp-6); font-size: 1rem; color: var(--c-text-3); }
