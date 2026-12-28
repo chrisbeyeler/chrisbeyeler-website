@@ -1,10 +1,12 @@
 # Changelog
 
-## 2026-12-28 — Neues Essay 2026: «Schütze, was du gestaltest»
+## 2026-12-28 — Neues Essay 2027: «Schütze, was du gestaltest»
 
-- Neue Seite `essay/2026/` im Design der Website: 8 Kapitel, rund 2300 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
-- Entwicklung zum Essay 2025: Jedes Kapitel stellt einen Satz von 2025 der Lage Ende 2026 gegenüber, dazu eine Vergleichstabelle (bleibt, verschärft, korrigiert)
-- `essay/` leitet neu auf `essay/2026/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
+- Neue Seite `essay/2027/` im Design der Website: 9 Kapitel, rund 2800 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
+- Entwicklung zum Essay 2025: Jedes Kapitel stellt einen Satz von 2025 der Lage Ende 2026 gegenüber, dazu eine Vergleichstabelle (bleibt, verschärft, neu, korrigiert)
+- Kapitel 7 «Eine Woche ohne Netz»: persönliche Prognose zum digitalen Shutdown, Notvorrat und Bargeld nach den Empfehlungen des Bundes
+- `essay/` leitet neu auf `essay/2027/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
+- Essay 2025 korrigiert: Wirtschaftspotenzial 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher KImpact)
 - Startseite: Essay-Sektion mit neuem Teaser. Die unbelegte Zahl «40 %» ist entfernt
 - Sitemap, `llms.txt`, `llms-full.txt`, Chatbot-Antwort und Worker-Prompt ergänzt. Der Worker muss separat ausgerollt werden
 - Belege zu allen Zahlen in `docs/audit/belege.md`, Abschnitt 7

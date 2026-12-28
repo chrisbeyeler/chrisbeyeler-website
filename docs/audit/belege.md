@@ -140,7 +140,7 @@ Nicht mitgezählt:
 
 **Bestätigt am 15. November 2026:** Der Auftraggeber hat die Zahlen und die Zuordnung der 54 nicht einzeln aufgeführten Einsätze bestätigt. Der Beleg (eigener Kalender) reicht ihm aus.
 
-## 7. Belege zum Essay 2026 (Stand 28. Dezember 2026)
+## 7. Belege zum Essay 2027 (Stand 28. Dezember 2026)
 
 | Aussage | Quelle |
 |---|---|
@@ -157,7 +157,13 @@ Nicht mitgezählt:
 | Rund 9'100 manipulierte Skills | JFrog, zitiert bei The Decoder |
 | 20'000 bis 30'000 zusätzliche Arbeitslose durch KI | Arbeitspapier KOF und Universität Zürich, zitiert bei SRF, vorläufig |
 | «Cyberangriffe» kommt im Essay 2025 einmal vor | Eigene Zählung in `essay/2025/index.html` |
+| Bis 16.12.2026 keine Ausfälle durch Angriffe, Unterbrüche nur bei vorsorglicher Abschaltung | BACS, 16.12.2026 |
+| Stadt Lausanne: Cyberangriff gemeldet am 28.12.2026, Website lausanne.ch an diesem Tag nicht erreichbar | Keystone-SDA via Nau, 28.12.2026 |
+| Genf schaltet Online-Angebote bis voraussichtlich 4.1.2027 ab, Solothurn schränkt elf Dienste ein | imTicker, 26.12.2026; Nau, Dezember 2026 |
+| Stromausfall Spanien und Portugal vom 28.4.2025, Cyberangriff ausgeschlossen | CBS News (Folgen), ingenieur.de (Untersuchungsbericht) |
+| Notvorrat: 9 Liter Wasser pro Person für drei Tage, Lebensmittel für rund eine Woche, Radio, Taschenlampe, Gaskocher, Bargeld | BWL: https://www.bwl.admin.ch/de/kluger-rat-notvorrat |
+| Bargeld für den Einkauf einer Woche und eine Tankfüllung | Nau mit Angaben des BWL, 23.12.2026 |
 
-Eigene Angabe des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten nach dem Kontoumzug (Dezember 2026), Einsatz von KI bei Posteingang und Buchhaltung, Erwartung eines KI-Winters.
+Eigene Angabe des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten nach dem Kontoumzug (Dezember 2026, Veröffentlichung am 28.12.2026 freigegeben), Einsatz von KI bei Posteingang und Buchhaltung, Erwartung eines KI-Winters, Prognose zu einem digitalen Ausfall in den nächsten Jahren.
 
-Bekannte Fehler im Essay 2025, bisher nicht geändert: «15,7 Mrd. USD» zum Wirtschaftspotenzial müsste nach PwC 15,7 Billionen heissen; der Schluss nennt noch «Präsident KImpact».
+Korrigiert im Essay 2025 am 28.12.2026: Wirtschaftspotenzial nach PwC 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher «KImpact»).

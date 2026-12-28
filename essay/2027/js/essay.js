@@ -1,12 +1,12 @@
-/* Essay 2026: aktives Kapitel im Verzeichnis, Prompt kopieren, teilen. Ohne JS bleibt der Text vollständig lesbar. */
+/* Essay 2027: aktives Kapitel im Verzeichnis, Prompt kopieren, teilen. Ohne JS bleibt der Text vollständig lesbar. */
 (function () {
     'use strict';
 
     // Verzeichnis: auf kleinen Bildschirmen eingeklappt starten
-    var toc = document.querySelector('.e26-toc details');
+    var toc = document.querySelector('.e27-toc details');
     if (toc && !window.matchMedia('(min-width: 72rem)').matches) toc.removeAttribute('open');
 
-    var links = Array.prototype.slice.call(document.querySelectorAll('.e26-toc a'));
+    var links = Array.prototype.slice.call(document.querySelectorAll('.e27-toc a'));
     var chapters = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
     if ('IntersectionObserver' in window) {
         var mark = new IntersectionObserver(function (entries) {

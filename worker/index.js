@@ -140,8 +140,9 @@ Meine Zitate:
 
 "Schuetze, was du gestaltest" (28. Dezember 2026), die Fortsetzung des ersten Essays.
 Kernbotschaft: Hackerangriffe laufen jetzt mit KI-Agenten. Wehren kann sich, wer versteht, wie sie arbeiten.
-Empfehlungen: Updates und Anmeldung in zwei Schritten zuerst, Rueckruf und Codewort gegen Deepfakes, wenige Rechte fuer eigene Agenten, Notfallplan auf Papier.
-Volltext: chrisbeyeler.ch/essay/2026/
+Empfehlungen: Updates und Anmeldung in zwei Schritten zuerst, Rueckruf und Codewort gegen Deepfakes, wenige Rechte fuer eigene Agenten, Notfallplan auf Papier, Notvorrat und Bargeld fuer rund eine Woche.
+Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
+Volltext: chrisbeyeler.ch/essay/2027/
 
 "Gestalte deine Zukunft mit KI" (2025), ein Manifest fuer bewussten KI-Umgang.
 Kernbotschaft: Nicht Angst, nicht blinder Hype, sondern kritisches Denken und aktives Handeln.

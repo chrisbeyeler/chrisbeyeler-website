@@ -68,8 +68,8 @@ const FAQ_DATABASE = {
         answer: '4.9 von 5 Sternen auf Google bei 165 Bewertungen für BEYONDER (Stand November 2026). Meine Teilnehmer schätzen die Praxisnähe und die verständlichen Erklärungen. «Hat meine Erwartungen übertroffen» (Daniel Keller), «Bringt Inspiration auf die Bühne» (Romi Hofer). Das freut mich jedes Mal.'
     },
     'essay': {
-        keywords: ['essay', 'manifest', 'text', 'artikel', 'zukunft', 'meinung', 'hacker', 'cyberangriff', 'cybersicherheit'],
-        answer: 'Mein neues Essay heisst «Schütze, was du gestaltest». Hackerangriffe laufen jetzt mit KI, und wehren kannst du dich, wenn du verstehst, wie sie arbeitet. Du findest es auf chrisbeyeler.ch/essay/2026/. Der Vorgänger von 2025, «Gestalte deine Zukunft mit KI», steht auf chrisbeyeler.ch/essay/2025/'
+        keywords: ['essay', 'manifest', 'text', 'artikel', 'zukunft', 'meinung', 'hacker', 'cyberangriff', 'cybersicherheit', 'shutdown', 'notvorrat'],
+        answer: 'Mein neues Essay heisst «Schütze, was du gestaltest». Hackerangriffe laufen jetzt mit KI, und wehren kannst du dich, wenn du verstehst, wie sie arbeitet. Du findest es auf chrisbeyeler.ch/essay/2027/. Der Vorgänger von 2025, «Gestalte deine Zukunft mit KI», steht auf chrisbeyeler.ch/essay/2025/'
     },
     'medien': {
         keywords: ['medien', 'presse', 'interview', 'srf', 'zeitung', 'pressekit', 'foto'],
