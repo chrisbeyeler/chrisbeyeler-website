@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 — Chatbot abgesichert
+
+- Worker nimmt nur noch Anfragen von chrisbeyeler.ch an (vorher jede Domain)
+- Worker begrenzt Fragen auf 1000 Zeichen, den Verlauf auf 10 Nachrichten und 12'000 Zeichen und prüft die Rollen
+- Rate-Limit von 20 Anfragen pro Minute und IP (Binding `CHAT_LIMITER` in `worker/wrangler.toml`)
+- Frontend maskiert Bot-Antworten vor dem Einfügen als HTML und lässt nur Links auf `https:` und `mailto:` zu
+- Eingabefelder auf 1000 Zeichen begrenzt; Hinweise bei zu langen oder zu schnellen Anfragen erscheinen im Chat
+- `.claude/settings.json` entfernt: Der Verweis auf den BEYONDER-Marketplace gehört nicht ins öffentliche Repo
 ## 2026-12-29 — Neuer Abschnitt «Orte» auf der Startseite
 
 - Startseite: neuer Abschnitt `#orte` zwischen «Stimmen» und «Über mich», Titel «Keynote Speaker für KI in Bern, Basel und Zürich», kurzer Text und Button zur Anfrage. Ziel: bei Suchen wie «keynote speaker bern» und «keynote speaker basel» besser gefunden werden
