@@ -69,7 +69,7 @@ const FAQ_DATABASE = {
     },
     'essay': {
         keywords: ['essay', 'manifest', 'text', 'artikel', 'zukunft', 'meinung', 'hacker', 'cyberangriff', 'cybersicherheit', 'shutdown', 'betrug'],
-        answer: 'Mein neues Essay heisst «Schütze, was du gestaltest». Es zeigt, warum Hackerangriffe auch dein Büro betreffen und wie du dich in 5 Arbeitstagen schützt. Du findest es auf chrisbeyeler.ch/essay/2027/. Der Vorgänger von 2025, «Gestalte deine Zukunft mit KI», steht auf chrisbeyeler.ch/essay/2025/'
+        answer: 'Mein neues Essay heisst «Schütze, was du gestaltest». Es zeigt, wie du mit KI baust, was du früher nur im Kopf hattest, und wie du dein Werk in 5 Arbeitstagen schützt. Du findest es auf chrisbeyeler.ch/essay/2027/. Der Vorgänger von 2025, «Gestalte deine Zukunft mit KI», steht auf chrisbeyeler.ch/essay/2025/'
     },
     'medien': {
         keywords: ['medien', 'presse', 'interview', 'srf', 'zeitung', 'pressekit', 'foto'],
