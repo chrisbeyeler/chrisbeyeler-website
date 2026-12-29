@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29 — Neuer Abschnitt «Orte» auf der Startseite
+
+- Startseite: neuer Abschnitt `#orte` zwischen «Stimmen» und «Über mich», Titel «Keynote Speaker für KI in Bern, Basel und Zürich», kurzer Text und Button zur Anfrage. Ziel: bei Suchen wie «keynote speaker bern» und «keynote speaker basel» besser gefunden werden
+- Nummern der folgenden Abschnitte um eins verschoben («Über mich» ist neu 04, «Anfrage» 10)
+- Nur bestehende Klassen, `css/style.css` und JavaScript sind unverändert
+
 ## 2026-12-29 — Neues Essay 2027: «Schütze, was du gestaltest»
 
 - Neue Seite `essay/2027/` im Design der Website: 11 Kapitel, rund 2300 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Geschrieben für Büroangestellte und KMU-Inhaberinnen und -Inhaber
