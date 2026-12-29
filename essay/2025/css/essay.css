@@ -888,6 +888,10 @@ img {
     margin: 2.5rem 0;
 }
 
+/* Verweis auf die Fortsetzung */
+.essay-hero__next { margin-top: 1.5rem; }
+.essay-hero__next a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--text-primary); text-decoration: underline; text-decoration-color: #FF9220; text-underline-offset: 0.3em; }
+
 .essay-outro__actions {
     display: flex;
     gap: 1rem;

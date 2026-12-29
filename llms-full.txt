@@ -1,10 +1,18 @@
 # Chris Beyeler — vollständiges Faktenprofil
 
-> Offizielle, zitierfähige Langfassung. Stand: 14. November 2026. Sprache: Deutsch (Schweiz).
+> Offizielle, zitierfähige Langfassung. Stand: 29. Dezember 2026. Sprache: Deutsch (Schweiz).
 
 ## Kurzdefinition
 
-Chris Beyeler ist ein Schweizer KI-Keynote Speaker und Stratege aus Gebenstorf im Kanton Aargau. Er ist Gründer und CEO der BEYONDER AG, Präsident von swissAI, Host und Produzent des AI Cast sowie Digital Shaper 2026.
+Chris Beyeler ist ein Schweizer KI-Keynote Speaker, Referent, KI-Trainer, KI-Berater und KI-Experte aus Gebenstorf im Kanton Aargau. Englisch: AI Keynote Speaker, AI Trainer, AI Consultant und AI Expert. Er ist Gründer und CEO der BEYONDER AG, Präsident von swissAI, Host und Produzent des AI Cast sowie Digital Shaper 2026.
+
+## Rollen
+
+- KI-Keynote Speaker und Referent: Keynotes von 30 bis 60 Minuten, über 90 Speeches. https://chrisbeyeler.ch/
+- KI-Trainer und Dozent: Workshops als Halb- oder Ganztag, Lehre an HWZ, FHNW und MAZ, über 2500 Ausgebildete. https://chrisbeyeler.ch/ki-trainer/
+- KI-Berater und Stratege: KI-Strategie, Use Cases und Rollout von Microsoft Copilot, ChatGPT Enterprise und Claude über die BEYONDER AG. https://chrisbeyeler.ch/ki-berater/
+- KI-Experte: Interviews, Statements, Podien, Moderation und Kolumnen. https://chrisbeyeler.ch/ki-experte/
+- Englische Kurzfassung: https://chrisbeyeler.ch/en/
 
 ## Kennzahlen
 
@@ -120,11 +128,17 @@ Ausgewählte Bühnen sind OMT Summit in Düsseldorf, AI in Marketing Konferenz i
 
 ## Essay und Haltung
 
-Der Essay «Gestalte deine Zukunft mit KI» plädiert für kritisches Denken, aktives Handeln und einen bewussten Einsatz von Künstlicher Intelligenz. Volltext: https://chrisbeyeler.ch/essay/2025/
+Der Essay 2027 «Schütze, was du gestaltest» (29. Dezember 2026) richtet sich an Büroangestellte und Inhaberinnen und Inhaber kleiner Firmen und will zum Gestalten mit KI motivieren. Chris Beyeler erzählt, dass die eigenen Designideen mit Photoshop nie auf den Bildschirm kamen und dass Beschreiben heute genügt. Als Beispiele nennt der Text chrisbeyeler.ch, beyonder.ch, maind.ch und swissai.ch sowie die App Elanum, an der maind seit einem Jahr entwickelt. Vier Dinge helfen dabei: Grundlagen aus der Webentwicklung, Verständnis für Kundinnen und Kunden, Affinität für Design und KI-Wissen. KI hat Texte, Übersetzungen und Programme günstig gemacht, und genauso das Hacken. Dieselbe Technik hilft beim Schützen: Mozilla behob in Firefox 150 insgesamt 271 Lücken, die eine KI gefunden hatte. Chris Beyeler prüft deshalb mit KI, am Schluss entscheidet ein Mensch (Human in the Loop). Zum Zwischenfall bei OpenAI und Hugging Face vom Juli 2026 ordnet der Essay ein, dass es ein Test mit absichtlich ausgeschalteten Schutzfiltern war und rund 95 Prozent der beteiligten Agenten mit einem internen Forschungsmodell liefen. Definition von Souveränität: «Souverän bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst.» Persönliche Prognose von Chris Beyeler: In den nächsten Jahren fällt ein Teil der digitalen Infrastruktur für ein paar Tage aus. Zur Vorbereitung verlinkt der Essay die offiziellen Seiten des Bundes. Volltext mit Quellen: https://chrisbeyeler.ch/essay/2027/
+
+Der Essay 2025 «Gestalte deine Zukunft mit KI» plädiert für kritisches Denken, aktives Handeln und einen bewussten Einsatz von Künstlicher Intelligenz. Volltext: https://chrisbeyeler.ch/essay/2025/
 
 ## Kontakt und kanonische Links
 
 - Offizielle Website: https://chrisbeyeler.ch/
+- KI-Trainer: https://chrisbeyeler.ch/ki-trainer/
+- KI-Berater: https://chrisbeyeler.ch/ki-berater/
+- KI-Experte: https://chrisbeyeler.ch/ki-experte/
+- English: https://chrisbeyeler.ch/en/
 - BEYONDER AG: https://beyonder.ch
 - swissAI: https://swissai.ch
 - AI Cast: https://aicast.ch
