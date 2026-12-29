@@ -46,7 +46,7 @@
 
 /* Fliesstext */
 .e27-text > section > p, .e27-text > section > ul, .e27-text > section > ol { max-width: 62ch; }
-.e27-text p + p, .e27-text ul + p, .e27-text ol + p, .e27-text figure + p { margin-top: var(--sp-4); }
+.e27-text p + p, .e27-text ul + p, .e27-text ol + p { margin-top: var(--sp-4); }
 .e27-text p, .e27-text li { font-size: 1.125rem; line-height: 1.62; }
 .e27-text h3 { margin: var(--sp-6) 0 var(--sp-2); font-size: 1.3125rem; line-height: 1.25; }
 .e27-text section > ul:not([class]), .e27-text section > ol:not([class]) { margin-top: var(--sp-4); padding-left: 1.35rem; list-style: disc; }
@@ -58,7 +58,8 @@
 
 .e27-chapter { margin-top: clamp(4.5rem, 3rem + 5vw, 7.5rem); scroll-margin-top: var(--sp-6); }
 .e27-text .e27-no { font-size: var(--fs-label); font-weight: 600; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--c-text-3); margin-bottom: var(--sp-3); }
-.e27-chapter h2 { font-size: clamp(2.125rem, 1.45rem + 2.9vw, 3.75rem); line-height: 1; }
+.e27-chapter h2 { margin-bottom: var(--sp-5); font-size: clamp(2.125rem, 1.45rem + 2.9vw, 3.75rem); line-height: 1; }
+.e27-text .e27-path + p { margin-top: var(--sp-6); }
 
 /* Der Weg in vier Schritten: Liste auf dem Handy, Zeile ab 42rem */
 .e27-text .e27-path { max-width: none; margin-top: var(--sp-7); padding: var(--sp-5); background: var(--e27-glow); color: #fff; }
@@ -75,23 +76,6 @@
     .e27-path li { align-content: start; padding: var(--sp-5) var(--sp-3) 0 0; border-left: 0; border-top: 2px solid rgba(255, 255, 255, 0.45); }
     .e27-path li::before { left: 0; top: -0.5rem; }
 }
-
-/* Balken um den Tag des Updates: Tage danach nach rechts, Tage davor nach links in Akzentfarbe. 77 = 70 Tage plus Rand */
-.e27-chart { container-type: inline-size; margin: var(--sp-6) 0; padding: var(--sp-5); background: var(--e27-glow); }
-.e27-chart table { width: 100%; border-collapse: collapse; }
-.e27-chart caption { padding-bottom: var(--sp-5); max-width: 24ch; text-align: left; font-size: 1.375rem; line-height: 1.2; font-weight: 700; color: #fff; }
-.e27-chart tbody { --day: calc((100cqw - 6rem) / 70); position: relative; display: block; }
-.e27-chart tbody::before { content: ''; position: absolute; inset: 0 auto 0 calc(var(--day) * 7); width: 1px; background: rgba(255, 255, 255, 0.6); }
-.e27-chart tbody tr { display: block; }
-.e27-chart tbody tr + tr { margin-top: var(--sp-4); }
-.e27-chart tbody th { display: block; padding: 0 0 var(--sp-1) calc(var(--day) * 7 + 0.75rem); text-align: left; font-weight: 500; font-size: 1rem; color: #E4ECF2; }
-.e27-chart tbody td { display: flex; align-items: center; gap: var(--sp-3); padding: 0 0 0 calc(var(--day) * 7); }
-.e27-chart tbody td.e27-minus { padding-left: 0; }
-.e27-chart b { color: #fff; font-weight: 700; font-size: 1.25rem; line-height: 1.2; white-space: nowrap; }
-.e27-bar { display: block; height: 1.25rem; flex: none; width: calc(var(--day) * var(--v)); background: #7FA89E; border-radius: 0 4px 4px 0; }
-.e27-bar--peak { background: #C8F25A; border-radius: 4px 0 0 4px; }
-.e27-text .e27-chart figcaption { margin-top: var(--sp-5); font-size: var(--fs-small); line-height: 1.5; color: #D3DDE6; }
-.e27-chart figcaption a { color: #fff; }
 
 /* Entwicklung 2025 bis 2027, auf dem Handy als Karten */
 .e27-table { width: 100%; margin-top: var(--sp-7); border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
@@ -133,5 +117,4 @@
 @media print {
     body.e27, .e27-text * { background: #fff !important; color: #000 !important; }
     body.e27::before, .e27-toc, .e27-progress, .e27-cta, .e27-prompt .btn { display: none !important; }
-    .e27-bar { border: 1px solid #000; }
 }

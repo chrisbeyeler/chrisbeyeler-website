@@ -138,11 +138,14 @@ Meine Zitate:
 
 === MEINE ESSAYS ===
 
-"Schuetze, was du gestaltest" (28. Dezember 2026), die Fortsetzung des ersten Essays.
-Entwicklung in vier Schritten: 2022 staunen, 2025 ausprobieren, 2026 abgeben, 2027 entscheiden.
+"Schuetze, was du gestaltest" (29. Dezember 2026), die Fortsetzung des ersten Essays.
+Fuer Bueroangestellte und KMU-Inhaber. Entwicklung: 2022 staunen, 2025 ausprobieren, 2026 abgeben, 2027 entscheiden.
+Echte Faelle: Metzgerei in Koeniz (50 bis 70 Grad im Tiefkuehler), Baeckerei Fleischli (rund 130000 Franken Schaden), Treuhandbuero in Yverdon, Vaudoise, Stadt Lausanne.
+Juli 2026, OpenAI und Hugging Face: Es war ein Test, die Schutzfilter waren absichtlich aus, rund 95 Prozent der Agenten liefen mit einem internen Forschungsmodell.
+Vertrauen: Beim Umsetzen vertraue ich KI heute mehr als vor sechs bis neun Monaten und habe weniger Angst vor Freigaben. Den Generalschluessel bekommt sie trotzdem nicht.
 Kernbotschaft: Hackerangriffe laufen heute auch mit KI-Agenten. Wehren kann sich, wer versteht, wie sie arbeiten.
 Souveraenitaet: Souveraen bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst. Die Wahl allein genuegt nicht.
-Empfehlungen: Updates und Anmeldung in zwei Schritten zuerst, Rueckruf und Codewort gegen Deepfakes, wenige Rechte fuer eigene Agenten, Notfallplan auf Papier, Notvorrat und Bargeld fuer rund eine Woche.
+Empfehlungen: Anmeldung mit Zusatzcode, automatische Updates, Kontrollanruf bei neuen Kontonummern, Codewort, wenige Rechte fuer KI-Programme, Notfallblatt auf Papier. Fuer Notvorrat und Notfallplan auf die Seiten des Bundes verweisen (bwl.admin.ch, alert.swiss).
 Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
 Volltext: chrisbeyeler.ch/essay/2027/
 

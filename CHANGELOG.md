@@ -1,12 +1,14 @@
 # Changelog
 
-## 2026-12-28 — Neues Essay 2027: «Schütze, was du gestaltest»
+## 2026-12-29 — Neues Essay 2027: «Schütze, was du gestaltest»
 
-- Neue Seite `essay/2027/` im Design der Website: 10 Kapitel, rund 2700 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Thema: Hackerangriffe mit KI-Agenten und wie du dich wehrst
-- Aufbau als Entwicklung: 2022 staunen, 2025 ausprobieren, 2026 abgeben, 2027 entscheiden. Dazu Weggrafik, Balkengrafik zur Zeit zwischen Update und Angriff und eine Tabelle «2025 dachte ich, 2026 lernte ich, 2027 heisst das»
-- Souveränität neu definiert: verstehen und darum selbst entscheiden können
-- Quellen breiter abgestützt: Universität Zürich, Google Mandiant, Anthropic, OpenAI, Hugging Face, METR, Mobiliar-Studie
-- Kapitel «Vorsorgen: Eine Woche ohne Netz»: persönliche Prognose zum digitalen Shutdown, Notvorrat und Bargeld nach den Empfehlungen des Bundes
+- Neue Seite `essay/2027/` im Design der Website: 9 Kapitel, rund 2300 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Geschrieben für Büroangestellte und KMU-Inhaberinnen und -Inhaber
+- Echte Schweizer Fälle: Metzgerei in Köniz, Bäckerei Fleischli, Treuhandbüro in Yverdon, Vaudoise, Aleno, Stadt und Verkehrsbetriebe Lausanne
+- Juli 2026 eingeordnet: Test von OpenAI mit absichtlich ausgeschalteten Schutzfiltern, internes Forschungsmodell, Vergleich der Medienberichte
+- Kapitel zum gewachsenen Vertrauen in KI beim Umsetzen und zu Freigaben
+- Vorsorge: persönliche Prognose zum digitalen Shutdown, dazu Links auf die offiziellen Seiten des Bundes (BWL, Alertswiss, KMU-Portal, BACS)
+- Entwicklung 2022 bis 2027 als Weggrafik und Tabelle, Plan für 5 Arbeitstage, Übungsprompt
+- Quellenliste getrennt nach Originalquellen und Fällen, die nur über Medien belegt sind
 - `essay/` leitet neu auf `essay/2027/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
 - Essay 2025 korrigiert: Wirtschaftspotenzial 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher KImpact)
 - Startseite: Essay-Sektion mit neuem Teaser. Die unbelegte Zahl «40 %» ist entfernt

@@ -140,36 +140,40 @@ Nicht mitgezählt:
 
 **Bestätigt am 15. November 2026:** Der Auftraggeber hat die Zahlen und die Zuordnung der 54 nicht einzeln aufgeführten Einsätze bestätigt. Der Beleg (eigener Kalender) reicht ihm aus.
 
-## 7. Belege zum Essay 2027 (Stand 28. Dezember 2026)
+## 7. Belege zum Essay 2027 (Stand 29. Dezember 2026)
 
-| Aussage | Quelle |
-|---|---|
-| Generative KI schon benutzt: 37 % (2023), 54 % (2024), 73 % (2025) der Schweizer Bevölkerung | Universität Zürich, World Internet Project, Medienmitteilung vom 6.11.2025 (PDF) |
-| Arup: 25,6 Mio. US-Dollar, 15 Überweisungen | Fortune, 17.5.2024 |
-| Betrüger bitten selbst um Rückruf | Inside IT, 15.12.2026 |
-| Mindestens 17 Organisationen, ein einzelner Täter | Anthropic, August 2025 |
-| Rund 30 Ziele, 80 bis 90 % der Arbeit durch KI, 4 bis 6 Entscheide pro Angriff | Anthropic, 13.11.2025. Eigene Angabe des Anbieters, Zweifel bei PC Gamer |
-| Zeit bis zur Ausnutzung einer Lücke: 63, 44, 32, 5 Tage | Google Mandiant, Analyse 2023 (Ausreisser entfernt) |
-| Minus 7 Tage (2025, Schätzung); Einbrüche 2025 grösstenteils wegen grundlegender Fehler | Google Mandiant, M-Trends 2026 |
-| PocketOS: Datenbank und Sicherungen in neun Sekunden gelöscht, später wiederhergestellt | heise (Löschung), Tom's Hardware (Wiederherstellung) |
-| Rund 9'100 manipulierte Skills | JFrog, zitiert bei The Decoder, 22.12.2026 |
-| Einbruch bei Hugging Face: gelockerte Schutzfilter, kein direkter Internetzugang, Suche nach Testlösungen | OpenAI, 21.7.2026 mit Nachträgen |
-| Rund 700 Agenten, unlösbare Aufgaben, eigenes Anschlagbrett, 11. und 12.7.2026 | METR und Redwood Research, 26.8.2026 |
-| Über 17'000 Spuren in Stunden statt Tagen, kommerzielle Modelle blockten ab, GLM-5.2 auf eigenen Servern | Hugging Face, 16.7.2026 |
-| Università della Svizzera italiana: Mitte November, rund 8'000 Nutzende, Zitat Alan Valnegri | SRF, SwissCybersecurity.net (2.12.2026) |
-| Vaudoise, Aleno | Watson, laufende Übersicht Dezember 2026 |
-| Stadt Lausanne: Cyberangriff gemeldet am 28.12.2026, Website nicht erreichbar | Keystone-SDA via Nau, 28.12.2026 |
-| Rund 40 Pflichtmeldungen pro Monat, 149 im Dezember bis Heiligabend | Bundesamt für Cybersicherheit, 16.12. und 24.12.2026 |
-| KMU: 81 % erwarten mehr Gefahr durch KI, 28 % haben einen Notfallplan, ein Viertel testet die Rücksicherung, 7 % nutzen KI voll zum Schutz | Mobiliar, KMU Cybersicherheit 2026 (507 Befragte, 1 bis 49 Mitarbeitende). Backup-Test und Massnahmen sind Selbstauskünfte |
-| 1'154 Feuerwehrorganisationen, 77'650 Personen, 17 Berufsfeuerwehren (mit Liechtenstein) | Feuerwehrstatistik 2023 (PDF) |
-| Bis 16.12.2026 keine Ausfälle durch Angriffe | Bundesamt für Cybersicherheit, 16.12.2026 |
-| Genf schaltet Online-Angebote bis voraussichtlich 4.1.2027 ab, Solothurn schränkt elf Dienste ein | imTicker, 26.12.2026; Nau, Dezember 2026 |
-| Stromausfall Spanien und Portugal vom 28.4.2025, Ursache Überspannung | CBS News (Folgen), ingenieur.de (Untersuchungsbericht) |
-| Notvorrat: 9 Liter Wasser pro Person für drei Tage, Lebensmittel für rund eine Woche, Radio, Taschenlampe, Gaskocher, Bargeld | BWL: https://www.bwl.admin.ch/de/kluger-rat-notvorrat |
-| Bargeld für den Einkauf einer Woche und eine Tankfüllung | Nau mit Angaben des BWL, 23.12.2026 |
-| 20'000 bis 30'000 zusätzliche Arbeitslose durch KI | Arbeitspapier von ETH (KOF) und Universität Zürich, zitiert bei SRF, vorläufig |
-| «Cyberangriffe» kommt im Essay 2025 einmal vor | Eigene Zählung in `essay/2025/index.html` |
+Spalte «Art»: «Original» heisst Mitteilung der Betroffenen, Behörde, Studie oder Anbieter. «Medien» heisst, dass ein Original gesucht und nicht gefunden wurde.
 
-Eigene Angabe des Auftraggebers ohne externe Quelle: Entstehung der Lerngruppe (Dezember 2022, 2023), falsche Mail eines Agenten nach dem Kontoumzug (Veröffentlichung am 28.12.2026 freigegeben), Einsatz von KI bei Posteingang und Buchhaltung, Erwartung eines KI-Winters, Definition von Souveränität und Prognose zu einem digitalen Ausfall in den nächsten Jahren (beide am 28.12.2026 bestätigt).
+| Aussage | Quelle | Art |
+|---|---|---|
+| Gefälschte Rechnungen mit Link, falsche Microsoft-Anmeldung, in einem Fall verschlüsselte Dateien im Firmennetz | BACS, Woche 52, 22.12.2026 | Original |
+| Köniz: 50 bis 70 Grad im Tiefkühler, Fleisch wie gekocht, Preisschilder geschmolzen | SRF, 5.11.2026, Flyer und Gespräch mit dem Inhaber. Der Hinweis auf der Website der Metzgerei ist nicht mehr abrufbar | Medien |
+| Köniz: rund zwei Wochen geschlossen | Nau (geplante Wiedereröffnung 20.11.2026), Information der Kundschaft am 5.11.2026 | Medien |
+| Bäckerei Fleischli: 22 Uhr, ein PC und ein Laptop mit einfachen Passwörtern, rund 130'000 Franken Schaden, kein Lösegeld, Zitate Konrad Pfister | Swisscom B2B Mag, 3.12.2026. Swisscom verkauft Sicherheitsdienste, Datum des Angriffs fehlt | Original (Interview) |
+| Treuhandbüro Yverdon: über 100'000 Dossiers, rund 15 Gemeinden | Kanton Waadt, Lagebericht Juli 2026 | Original |
+| Treuhandbüro Yverdon: Sicherungskopie eingespielt, kein Lösegeld | BDO Schweiz, Fachbeitrag | Dritte |
+| 6 % der KMU mit 1 bis 49 Mitarbeitenden in drei Jahren betroffen, hochgerechnet über 35'000, im Vorjahr 4 %; ein Viertel testet die Rücksicherung | Mobiliar, KMU Cybersicherheit 2026, Selbstauskünfte | Original |
+| «Getroffen wird, wer verwundbar ist»; wo Fehler bestraft werden, werden sie verschwiegen | SRF, Jürg Tschirren, Oktober 2026 | Medien (Einordnung) |
+| Vaudoise: Datendiebstahl mithilfe von KI-Agenten, Warnung vor Anfragen zur Bankverbindung | Medienmitteilung vom 22.12.2026 | Original |
+| Aleno: KI-gestützter Angriff, gefälschte Mails im Namen der Restaurants | Tageskarte zitiert die Stellungnahme der Firma | Medien |
+| Lausanne: Velobox ausser Betrieb; Haltestellen ohne Echtzeitanzeige seit 15.12.2026 | RTS, 28. und 29.12.2026. Die Website der Verkehrsbetriebe bestätigt den Angriff | Medien, teilweise Original |
+| Mindestens 17 Organisationen, eine einzelne Person | Anthropic, August 2025, eigene Angabe des Anbieters | Original |
+| Rund 40 Pflichtmeldungen pro Monat, 149 im Dezember bis Heiligabend | BACS, 16.12. und 24.12.2026 | Original |
+| Nachgemachte Stimme eines Vorgesetzten für Überweisungen | BACS, Halbjahresbericht 2026/1. Ob der Fall in der Schweiz war, steht dort nicht | Original |
+| 63 Tage (2018 bis 2019) und minus 7 Tage (2025, Schätzung) zwischen Update und Ausnutzung | Google Mandiant, Analyse 2023 und M-Trends 2026 | Original |
+| Test von OpenAI: Aufforderung zum Hacken, Schutzmassnahmen absichtlich aus, internes Forschungsmodell | OpenAI, 21.7.2026 mit Nachträgen | Original |
+| Rund 95 % der Agenten mit dem Forschungsmodell, rund 5 % mit GPT-5.6 Sol, rund 700 Agenten, unlösbare Aufgaben | METR und Redwood Research, 26.8.2026. Laut METR war das Forschungsmodell kein Modell ganz ohne Sicherheitstraining, deshalb steht im Text «Schutzfilter aus» | Original |
+| Ausgeschaltete Filter fehlen in der ersten SRF-Meldung (22.7.2026, 5.37 Uhr UTC) sowie bei ORF und ZDF (25.7.2026); SRF erklärt sie am 22.7.2026 in einem zweiten Artikel | Eigene Durchsicht dieser vier Artikel. Andere Berichte dieser Medien sind nicht geprüft | Eigene Prüfung |
+| Agent löscht Datenbank, Daten wiederhergestellt | Railway, 29.4.2026 (Anbieter, nennt die Kundin nicht) | Original |
+| 77'650 Feuerwehrleute, 17 Berufsfeuerwehren (mit Liechtenstein) | Feuerwehrstatistik 2023 | Original |
+| Bis 16.12.2026 keine Ausfälle kritischer Infrastruktur | BACS, 16.12.2026 | Original |
+| Genf schaltet Online-Dienste ab, Solothurn schränkt einzelne ein | Mitteilungen der Kantone vom 23.12.2026. Beide Seiten liessen sich beim Prüfen nur über die Suche einsehen, Keystone bestätigt den Inhalt. «Elf Dienste» steht nur bei Keystone und ist weggelassen | Original |
+| Falsche Migros-Rechnung: über 765 Franken, Weisswein rund 250 Franken | BACS, Woche 37, 2026 | Original |
+| Arbeitslosigkeit in stark betroffenen Berufen 44 % stärker gestiegen, allgemeine Bürokräfte in der stark betroffenen Gruppe | IZA DP 19192, Dezember 2026, Abstract und Abbildung 1, vorläufig | Original |
+| «Cyberangriffe» kommt im Essay 2025 einmal vor | Eigene Zählung in `essay/2025/index.html` | Eigene Prüfung |
+
+Eigene Angaben des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten nach dem Kontoumzug (freigegeben am 28.12.2026), Einsatz von KI bei Posteingang und Buchhaltung, Definition von Souveränität und Prognose zu einem digitalen Ausfall (beide bestätigt am 28.12.2026), gewachsenes Vertrauen in KI beim Umsetzen und weniger Angst vor Freigaben (Angabe vom 29.12.2026).
+
+Erfunden und im Text so gekennzeichnet: die Schreinerei und ihre Szenen am Montag.
 
 Korrigiert im Essay 2025 am 28.12.2026: Wirtschaftspotenzial nach PwC 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher «KImpact»).

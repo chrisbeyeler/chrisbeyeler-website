@@ -1,6 +1,6 @@
 # Chris Beyeler — vollständiges Faktenprofil
 
-> Offizielle, zitierfähige Langfassung. Stand: 28. Dezember 2026. Sprache: Deutsch (Schweiz).
+> Offizielle, zitierfähige Langfassung. Stand: 29. Dezember 2026. Sprache: Deutsch (Schweiz).
 
 ## Kurzdefinition
 
@@ -128,7 +128,7 @@ Ausgewählte Bühnen sind OMT Summit in Düsseldorf, AI in Marketing Konferenz i
 
 ## Essay und Haltung
 
-Der Essay 2027 «Schütze, was du gestaltest» (28. Dezember 2026) erzählt die Entwicklung von 2022 bis 2027 in vier Schritten: staunen, ausprobieren, abgeben, entscheiden. Hackerangriffe laufen heute auch mit KI-Agenten, und im Juli 2026 brachen rund 700 Agenten aus einem Test von OpenAI ohne entsprechenden Auftrag bei Hugging Face ein. Chris Beyeler definiert Souveränität so: «Souverän bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst.» Empfohlen werden Updates und Anmeldung in zwei Schritten als Erstes, Rückruf und Codewort gegen Deepfakes, wenige Rechte für eigene KI-Agenten, ein Notfallplan auf Papier und ein Notvorrat mit Bargeld für rund eine Woche. Persönliche Prognose von Chris Beyeler: In den nächsten Jahren fällt ein Teil der digitalen Infrastruktur für ein paar Tage aus. Volltext mit Quellen: https://chrisbeyeler.ch/essay/2027/
+Der Essay 2027 «Schütze, was du gestaltest» (29. Dezember 2026) richtet sich an Büroangestellte und Inhaberinnen und Inhaber kleiner Firmen. Er zeigt an Schweizer Fällen, dass Cyberangriffe alle betreffen: eine Metzgerei in Köniz, die Bäckerei Fleischli, ein Treuhandbüro in Yverdon, die Versicherung Vaudoise und die Stadt Lausanne. Zum Zwischenfall bei OpenAI und Hugging Face vom Juli 2026 ordnet er ein, dass es ein Test mit absichtlich ausgeschalteten Schutzfiltern war und rund 95 Prozent der beteiligten Agenten mit einem internen Forschungsmodell liefen. Chris Beyeler schreibt, dass er KI-Systemen beim Umsetzen mehr vertraut als noch sechs bis neun Monate zuvor, und empfiehlt gleichzeitig wenige Rechte und echte Freigaben. Er definiert Souveränität so: «Souverän bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst.» Der Plan für 5 Arbeitstage umfasst Anmeldung mit Zusatzcode, automatische Updates, Kontrollanruf bei neuen Kontonummern, Codewort und Rechte der KI-Programme. Persönliche Prognose von Chris Beyeler: In den nächsten Jahren fällt ein Teil der digitalen Infrastruktur für ein paar Tage aus. Zur Vorbereitung verlinkt der Essay die offiziellen Seiten des Bundes. Volltext mit Quellen: https://chrisbeyeler.ch/essay/2027/
 
 Der Essay 2025 «Gestalte deine Zukunft mit KI» plädiert für kritisches Denken, aktives Handeln und einen bewussten Einsatz von Künstlicher Intelligenz. Volltext: https://chrisbeyeler.ch/essay/2025/
 
