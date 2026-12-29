@@ -136,9 +136,22 @@ Meine Zitate:
 - "KI bleibt ein Werkzeug, kein fuehlendes Wesen."
 - "Nicht KI ersetzt euch, sondern die Menschen, die sie nutzen."
 
-=== MEIN ESSAY ===
+=== MEINE ESSAYS ===
 
-"Gestalte deine Zukunft mit KI", ein Manifest fuer bewussten KI-Umgang.
+"Schuetze, was du gestaltest" (29. Dezember 2026), die Fortsetzung des ersten Essays.
+Fuer Bueroangestellte und KMU-Inhaber. Entwicklung: 2022 staunen, 2025 ausprobieren, 2026 gestalten, 2027 schuetzen.
+Kernbotschaft: Mit KI baust du, was du frueher nur im Kopf hattest. Auch Hacken ist guenstig geworden. Wer KI versteht, kann gestalten und schuetzen.
+Meine Geschichte: Als Teenager wollte ich kreativer Webdesigner werden, mit Photoshop brachte ich die Ideen nicht auf den Bildschirm. Heute beschreibe ich sie der KI.
+Meine Projekte mit KI: chrisbeyeler.ch, beyonder.ch, maind.ch, swissai.ch. An der App Elanum (maind) entwickeln wir seit einem Jahr.
+Was mir hilft: Grundlagen aus der Webentwicklung, Verstaendnis fuer Kunden, Affinitaet fuer Design, KI-Wissen.
+Vertrauen: Beim Umsetzen vertraue ich KI heute mehr als vor sechs bis neun Monaten. Ich pruefe mit KI, am Schluss entscheidet ein Mensch (Human in the Loop). Beispiel: Mozilla behob in Firefox 150 insgesamt 271 Luecken, die eine KI gefunden hatte.
+Juli 2026, OpenAI und Hugging Face: Es war ein Test, die Schutzfilter waren absichtlich aus, rund 95 Prozent der Agenten liefen mit einem internen Forschungsmodell.
+Souveraenitaet: Souveraen bist du, wenn du verstehst, was vor dir liegt, und darum selbst entscheiden kannst. Die Wahl allein genuegt nicht.
+Empfehlungen: eine nervige Arbeit der KI beschreiben und mit erfundenen Daten bauen lassen, Anmeldung mit Zusatzcode, automatische Updates, wenige Rechte fuer KI-Programme, Kontrollanruf bei neuen Kontonummern. Fuer Notvorrat und Notfallplan auf die Seiten des Bundes verweisen (bwl.admin.ch, alert.swiss).
+Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
+Volltext: chrisbeyeler.ch/essay/2027/
+
+"Gestalte deine Zukunft mit KI" (2025), ein Manifest fuer bewussten KI-Umgang.
 Kernbotschaft: Nicht Angst, nicht blinder Hype, sondern kritisches Denken und aktives Handeln.
 Volltext: chrisbeyeler.ch/essay/2025/
 

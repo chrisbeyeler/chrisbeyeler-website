@@ -734,7 +734,7 @@ h3.subhead { display: block; }
 .essay__grid { display: grid; gap: var(--sp-7); align-items: start; }
 .essay__lead { color: var(--c-text); font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.5rem); line-height: 1.12; letter-spacing: var(--ls-h3); font-weight: 650; max-width: 26ch; }
 .essay__text { margin-top: var(--sp-6); display: grid; gap: var(--sp-5); max-width: var(--measure); }
-.essay__cta { margin-top: var(--sp-6); }
+.essay__cta { margin-top: var(--sp-6); display: flex; flex-wrap: wrap; gap: var(--sp-3); }
 .essay__image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-s); }
 @media (min-width: 60rem) { .essay__grid { grid-template-columns: 7fr 5fr; gap: var(--sp-9); } }
 

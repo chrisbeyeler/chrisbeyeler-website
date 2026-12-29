@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-29 — Neues Essay 2027: «Schütze, was du gestaltest»
+
+- Neue Seite `essay/2027/` im Design der Website: 11 Kapitel, rund 2300 Wörter, eigenes schlankes CSS und JS (ohne GSAP). Geschrieben für Büroangestellte und KMU-Inhaberinnen und -Inhaber
+- Einstieg über die eigene Geschichte: Designideen, die mit Photoshop nie auf den Bildschirm kamen, und vier Projekte mit KI (chrisbeyeler.ch, beyonder.ch, maind.ch, swissai.ch) sowie Elanum
+- Hacken als Beispiel dafür, was KI günstig gemacht hat, mit zwei kurzen Schweizer Fällen (Metzgerei in Köniz, Vaudoise)
+- Prüfungen mit KI und Human in the Loop, belegt mit Mozilla (271 Lücken in Firefox 150) und curl
+- Juli 2026 eingeordnet: Test von OpenAI mit absichtlich ausgeschalteten Schutzfiltern, internes Forschungsmodell, Vergleich der Medienberichte
+- Kapitel zum gewachsenen Vertrauen in KI, zu Freigaben und zum Arbeiten «wie ein Oktopus»
+- Vorsorge: persönliche Prognose zum digitalen Shutdown, dazu Links auf die offiziellen Seiten des Bundes (BWL, Alertswiss, KMU-Portal, BACS)
+- Entwicklung 2022 bis 2027 als Weggrafik und Tabelle, Plan für 5 Arbeitstage, Prompt für den Montag
+- Quellenliste getrennt nach Originalquellen und Fällen, die nur über Medien belegt sind
+- `essay/` leitet neu auf `essay/2027/`; das Essay 2025 bleibt unter seiner Adresse und verlinkt die Fortsetzung
+- Essay 2025 korrigiert: Wirtschaftspotenzial 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher KImpact)
+- Startseite: Essay-Sektion mit neuem Teaser. Die unbelegte Zahl «40 %» ist entfernt
+- Sitemap, `llms.txt`, `llms-full.txt`, Chatbot-Antwort und Worker-Prompt ergänzt. Der Worker muss separat ausgerollt werden
+- Belege zu allen Zahlen in `docs/audit/belege.md`, Abschnitt 7
+
 ## 2026-12-17 — Rollenseiten für Suche nach KI-Trainer, KI-Berater, KI-Experte und AI
 
 - Neue Seiten `ki-trainer/`, `ki-berater/`, `ki-experte/` und `en/`, je mit eigenem Title, Description, FAQ und JSON-LD (WebPage, Service, FAQPage, BreadcrumbList), verknüpft mit `#chris-beyeler`

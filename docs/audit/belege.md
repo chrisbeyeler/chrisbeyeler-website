@@ -61,7 +61,7 @@ Ohne diese Angaben bleibt die Seite an den genannten Stellen schwächer als mög
 | 8 | **Bestätigung «165 Google-Bewertungen»** und ob das Firmenprofil auf der Speaker-Seite stehen soll | Zahl stammt aus der Recherche |
 | 9 | **ProvenExpert:** aktuelle Note mit öffentlichem Link, oder es bleibt weg | – |
 | 10 | **Podcast-Zahlen** 1000 Abonnements, 900 Publikum pro Folge, 8000 Reichweite: Quelle und Stand | Stehen unbelegt in der Podcast-Sektion |
-| 11 | **Essay:** «KMU, die mit KI ihre Prozesse um 40 % beschleunigen»: Quelle oder Umformulierung | Zahl ohne Beleg |
+| 11 | ~~Essay: «KMU, die mit KI ihre Prozesse um 40 % beschleunigen»~~ | **Erledigt am 28.12.2026:** Satz mit dem neuen Teaser entfernt |
 | 12 | **Lehre:** Ist die Tätigkeit an MAZ, SIB und zB. aktuell oder früher? Für SIB wurde kein Beleg gefunden. | Kurzprofil und Schema |
 | 13 | **«Dachverband»:** swissai.ch nennt sich «Anwenderverband für Künstliche Intelligenz». Welche Bezeichnung gilt? | Über mich, FAQ, Schema, llms.txt |
 | 14 | **«Gründer»:** Laut Handelsregister übernahm Chris 2019 die 2013 eingetragene Talent Sourcing GmbH und benannte sie um. Ist «gegründet 2019» so gewollt? | Kurzprofil, Schema |
@@ -139,3 +139,35 @@ Nicht mitgezählt:
 11 Einträge der Seite fehlen im Kalender (2026: 7, 2025: 1, früher: 3). Sie stammen aus der Liste des Auftraggebers vom 14.11.2026 und aus Veranstalter-Quellen.
 
 **Bestätigt am 15. November 2026:** Der Auftraggeber hat die Zahlen und die Zuordnung der 54 nicht einzeln aufgeführten Einsätze bestätigt. Der Beleg (eigener Kalender) reicht ihm aus.
+
+## 7. Belege zum Essay 2027 (Stand 29. Dezember 2026)
+
+Spalte «Art»: «Original» heisst Mitteilung der Betroffenen, Behörde, Studie oder Anbieter. «Medien» heisst, dass ein Original gesucht und nicht gefunden wurde.
+
+| Aussage | Quelle | Art |
+|---|---|---|
+| Person mit einfachen Programmierkenntnissen baut mit KI Schadsoftware und verkauft sie für 400 bis 1200 Dollar, Konto gesperrt | Anthropic, August 2025, eigene Angabe des Anbieters | Original |
+| Unbefugtes Eindringen ist strafbar | StGB Art. 143bis Abs. 1, Fedlex, gelesen am 29.12.2026 (auf Antrag, Freiheitsstrafe bis zu drei Jahren oder Geldstrafe) | Original |
+| 271 Lücken in Firefox 150 mit KI gefunden und behoben, «Defenders finally have a chance to win, decisively» (sinngemäss übersetzt) | Mozilla, Blog, 22.4.2026 (UTC). Zusammenarbeit mit Anthropic, das die KI liefert | Original |
+| Über 100 Leute schrieben am Code mit | Mozilla Hacks, 7.5.2026 | Original |
+| KI-Berichte stimmen meistens, Einschätzung der Schwere bleibt schwach | Daniel Stenberg (curl), Blog, 22.10.2026. Stenberg schreibt, das gelte auch für Menschen | Original |
+| 7 von 100 kleinen Firmen setzen KI konsequent zum Schutz ein | Mobiliar, KMU Cybersicherheit 2026, S. 19, «voll und ganz umgesetzt» | Original |
+| Elanum: App für Menschen, die einander kennenlernen wollen, seit Oktober 2026 online | maind.ch, gelesen am 29.12.2026 | Original |
+| swissAI: über 450 Mitglieder | swissai.ch, gelesen am 29.12.2026 | Original |
+| Köniz: 50 bis 70 Grad im Tiefkühler, Fleisch wie gekocht, Preisschilder geschmolzen | SRF, 5.11.2026, Flyer und Gespräch mit dem Inhaber. Der Hinweis auf der Website der Metzgerei ist nicht mehr abrufbar | Medien |
+| Bäckerei Fleischli: rund 130'000 Franken Schaden, kein Lösegeld, Excel-Listen, Kundschaft merkte nichts, Zitat Konrad Pfister | Swisscom B2B Mag, 3.12.2026. Swisscom verkauft Sicherheitsdienste, Datum des Angriffs fehlt | Original (Interview) |
+| Ein Viertel der KMU mit 1 bis 49 Mitarbeitenden testet das Zurückspielen der Sicherung regelmässig | Mobiliar, KMU Cybersicherheit 2026, Selbstauskünfte | Original |
+| Vaudoise: Namen und Geburtsdaten mithilfe von KI-Agenten gestohlen | Medienmitteilung vom 22.12.2026 | Original |
+| Nachgemachte Stimme eines Vorgesetzten für Überweisungen | BACS, Halbjahresbericht 2026/1. Ob der Fall in der Schweiz war, steht dort nicht | Original |
+| Test von OpenAI: Aufforderung zum Hacken, Schutzmassnahmen absichtlich aus, internes Forschungsmodell | OpenAI, 21.7.2026 mit Nachträgen | Original |
+| Rund 95 % der Agenten mit dem Forschungsmodell, rund 5 % mit GPT-5.6 Sol (im Text «ein Modell, das es zu kaufen gibt»), unlösbare Aufgaben | METR und Redwood Research, 26.8.2026. Laut METR war das Forschungsmodell kein Modell ganz ohne Sicherheitstraining, deshalb steht im Text «Schutzfilter aus» | Original |
+| Ausgeschaltete Filter fehlen in der ersten SRF-Meldung (22.7.2026, 5.37 Uhr UTC) sowie bei ORF und ZDF (25.7.2026); SRF erklärt sie am 22.7.2026 in einem zweiten Artikel | Eigene Durchsicht dieser vier Artikel. Andere Berichte dieser Medien sind nicht geprüft | Eigene Prüfung |
+| Bis 16.12.2026 keine Ausfälle kritischer Infrastruktur | BACS, 16.12.2026 | Original |
+| Falsche Migros-Rechnungen, die Telefonnummer in der Mail führt zu den Betrügern | BACS, Woche 37, 2026 | Original |
+| Arbeitslosigkeit in stark betroffenen Berufen 44 % stärker gestiegen, allgemeine Bürokräfte in der stark betroffenen Gruppe | IZA DP 19192, Dezember 2026, Abstract und Abbildung 1, vorläufig | Original |
+
+Eigene Angaben des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten nach dem Kontoumzug (freigegeben am 28.12.2026), Einsatz von KI bei Posteingang und Buchhaltung, Definition von Souveränität und Prognose zu einem digitalen Ausfall (beide bestätigt am 28.12.2026), gewachsenes Vertrauen in KI beim Umsetzen und weniger Angst vor Freigaben (Angabe vom 29.12.2026). Ebenfalls Angaben vom 29.12.2026: Wunsch als Teenager, Webdesigner zu werden, Agentur und Photoshop; die vier Projekte und was sie leisten; swissAI wird als Nächstes zur App; Elanum seit einem Jahr in Entwicklung, «fast» fertig, Tokenkosten «wären über 250'000» (Währung offen, im Text «über eine Viertelmillion»); vier Gründe, warum es gelingt; Prüfungen mit KI und Human in the Loop; Oktopus und «ein wenig verwerflich».
+
+Erfundene Beispiele im Text: Frau Meier mit der Rechnung per Post und die neue Kollegin mit dem Generalschlüssel.
+
+Korrigiert im Essay 2025 am 28.12.2026: Wirtschaftspotenzial nach PwC 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher «KImpact»).
