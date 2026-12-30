@@ -1,0 +1,62 @@
+/* Prognosen. Baut auf /css/style.css und /essay/2027/css/essay.css auf. Eigenes mit Präfix pg. */
+
+.pg .e27-hero h1 { max-width: 13ch; }
+.pg-nb { white-space: nowrap; }
+#shutdown { scroll-margin-top: 6rem; }
+
+/* Urteil: Zeichen und Wort, die Farbe trägt nie allein */
+.pg-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: var(--fs-small); line-height: 1.35; font-weight: 650; color: var(--c-text); }
+.pg-tag::before { content: ''; flex: none; width: 0.875rem; height: 0.875rem; border: 2px solid var(--c-accent); border-radius: 50%; }
+.pg-tag--ja::before { background: var(--c-accent); }
+.pg-tag--teil::before { background: linear-gradient(90deg, var(--c-accent) 50%, transparent 50%); }
+.pg-tag--nein::before { border-color: #FF9E8A; background: linear-gradient(45deg, transparent 42%, #FF9E8A 42%, #FF9E8A 58%, transparent 58%); }
+.pg-tag--offen::before { border-color: var(--c-text-3); }
+.pg-tag--ohne::before { border-color: var(--c-text-3); border-style: dashed; }
+
+/* Bilanz 2024 bis 2026 */
+.e27-text .pg-score { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-5) var(--sp-4); max-width: none; margin-top: var(--sp-6); padding: var(--sp-5); background: var(--e27-glow); color: #fff; }
+.e27-text .pg-score li + li { margin-top: 0; }
+.pg-score b { display: block; font-family: var(--font-display); font-weight: var(--fw-display); font-stretch: var(--stretch-display); font-size: clamp(2.5rem, 2rem + 2vw, 3.5rem); line-height: 1; }
+.pg-score span { font-size: 1rem; line-height: 1.35; color: #E4ECF2; }
+@media (min-width: 42rem) { .e27-text .pg-score { grid-template-columns: repeat(5, 1fr); } }
+
+/* Übersicht: Jahr, Forecast, Ergebnis */
+.e27-table.pg-years tbody th { width: 4.5rem; font-size: 1.3125rem; line-height: 1.2; }
+.e27-table.pg-years td { color: var(--c-text-2); font-weight: 400; }
+.e27-table.pg-years td:nth-child(2) { width: 45%; color: var(--c-text); font-weight: 600; }
+.pg-years .pg-tag { display: flex; margin-bottom: var(--sp-1); }
+.pg-years a { color: inherit; }
+@media (max-width: 41.99rem) { .e27-table.pg-years tbody th, .e27-table.pg-years td:nth-child(2) { width: auto; } }
+
+/* Geprüfte Aussagen 2024 bis 2026 */
+.e27-text .pg-check { max-width: none; margin-top: var(--sp-6); }
+.pg-check > li { display: grid; gap: var(--sp-2) var(--sp-5); padding-block: var(--sp-5); border-top: 1px solid var(--c-line); }
+.e27-text .pg-check > li + li { margin-top: 0; }
+.e27-text .pg-check h3 { margin: 0; }
+.e27-text .pg-check p { margin-top: var(--sp-2); font-size: 1.0625rem; }
+@media (min-width: 42rem) { .pg-check > li { grid-template-columns: 9.5rem 1fr; } .pg-check .pg-tag { align-self: start; padding-top: 0.25rem; } }
+
+/* Prognosen 2027 */
+.e27-text .pg-group { margin-top: var(--sp-8); padding-bottom: var(--sp-3); font-size: 1.625rem; }
+.pg-card { padding-block: var(--sp-5) var(--sp-6); border-top: 1px solid var(--c-line); }
+.pg-card h4 { display: grid; grid-template-columns: 2.25rem 1fr; font-size: 1.3125rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.015em; color: var(--c-text); }
+.pg-card h4 > span { color: var(--c-accent); }
+.pg-card > p { max-width: 60ch; margin-top: var(--sp-3); }
+.pg-card dl { display: grid; gap: var(--sp-4) var(--sp-5); margin-top: var(--sp-5); padding: var(--sp-4) var(--sp-5); background: var(--c-surface); }
+.pg-card dt { font-size: var(--fs-small); font-weight: 600; color: var(--c-text-3); }
+.pg-card dd { margin: 0.2rem 0 0; font-size: 1rem; line-height: 1.45; color: var(--c-text); }
+.pg-card dd + dd { margin-top: var(--sp-4); }
+.pg-card dd b { font-size: 1.3125rem; line-height: 1.2; }
+.pg-bar { display: block; height: 6px; margin-top: 0.5rem; border-radius: 3px; background: linear-gradient(90deg, var(--c-accent) var(--p), var(--c-line-strong) var(--p)); }
+@media (min-width: 42rem) {
+    .pg-card dl { grid-template-columns: 1fr 1fr 6.5rem; }
+    /* Zwei Messwerte: Heute und Ziel stehen auf gleicher Höhe */
+    .pg-card--2 dl { grid-template-rows: auto auto auto; row-gap: 0; }
+    .pg-card--2 dl > div { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+}
+
+/* Kosten: Hinweis neben den Prognosen */
+.pg-note { margin-top: var(--sp-8); padding: var(--sp-5); border: 1px solid var(--c-line-strong); }
+.e27-text .pg-note h3 { margin-top: 0; }
+
+@media print { .pg-card, .pg-check > li { break-inside: avoid; } }

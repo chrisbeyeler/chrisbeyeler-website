@@ -71,6 +71,10 @@ const FAQ_DATABASE = {
         keywords: ['essay', 'manifest', 'text', 'artikel', 'zukunft', 'meinung', 'hacker', 'cyberangriff', 'cybersicherheit', 'shutdown', 'betrug'],
         answer: 'Mein neues Essay heisst «Schütze, was du gestaltest». Es zeigt, wie du mit KI baust, was du früher nur im Kopf hattest, und wie du dein Werk in 5 Arbeitstagen schützt. Du findest es auf chrisbeyeler.ch/essay/2027/. Der Vorgänger von 2025, «Gestalte deine Zukunft mit KI», steht auf chrisbeyeler.ch/essay/2025/'
     },
+    'prognosen': {
+        keywords: ['prognose', 'forecast', 'voraussage', 'vorhersage', 'faktencheck', 'ki-winter', ' agi'],
+        answer: 'Ich prüfe meine eigenen Prognosen. Beim KI-Winter 2025 lag ich gründlich daneben. Für 2027 sage ich: Es kommt der Sturm, KI kommt überall gleichzeitig an. Meine 8 Prognosen mit Messlatte und Chance findest du auf chrisbeyeler.ch/prognosen/. Im Dezember 2027 trage ich ein, was eingetroffen ist.'
+    },
     'medien': {
         keywords: ['medien', 'presse', 'interview', 'srf', 'zeitung', 'pressekit', 'foto'],
         answer: 'Du findest mich in SRF, Ringier/Bilanz, persoenlich.com, Aargauer Zeitung, Handelszeitung, topsoft, Netzwoche und weiteren Medien. Das Pressekit mit Bio-Texten und Profi-Fotos gibts auf chrisbeyeler.ch. Für Medienanfragen: chris@beyonder.ch'
