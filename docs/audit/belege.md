@@ -201,18 +201,15 @@ Spalte «Art» wie in Abschnitt 7. Die Chancen in Prozent und die Messlatten sin
 | 66 % verlassen sich bei der Arbeit auf KI-Resultate, ohne sie zu prüfen, über 48'000 Befragte in 47 Ländern | Universität Melbourne und KPMG, 2025 | Original |
 | 35 % der KMU bauen KI bewusst in Abläufe ein, 12 % rechnen damit, künftig auf Personal verzichten zu können | AXA KMU-Arbeitsmarktstudie, 15.9.2026, 336 KMU. Die Mitteilung nennt auch «jedes neunte», die Seite nimmt die 12 % aus dem Text | Original |
 | Anteil Juniorstellen minus 32 % | KI-Report von jobs.ch, Netzwoche, 24.6.2026. Herstellerstudie, Vergleich mit der Zeit vor der generativen KI | Medien |
-| 3,1 % Arbeitslose bei den 15- bis 24-Jährigen im November 2026 | Seco, 7.12.2026 | Original |
 | Cursor: Gründung 2022, 3 Mrd. Dollar Umsatz aufs Jahr gerechnet im Frühling 2026, Kauf durch SpaceX für 60 Mrd. im August 2026 | Wikipedia (englisch) mit Verweis auf Bloomberg und SpaceX | Medien |
 | Lovable über 600 Mio. Dollar | Founderland, 1.11.2026, Angabe aus der Firma | Medien |
 | Galaxus: KI-Assistenten suchen und vergleichen, kaufen können sie nicht | Netzwoche, 11.11.2026 | Medien |
 | Gemini bedient Apps am Handy, Start in den USA und Südkorea als Beta | Android Developers Blog, 25.2.2026. Ob Europa bis Ende 2026 dazukam, ist nicht belegt | Original |
 | Rund 560'000 neue Apps im 1. Halbjahr 2026, rund 600'000 im Jahr 2025 | Sensor Tower, 9to5Mac, 20.7.2026 | Medien |
-| Über 30 Mio. bezahlte Copilot-Plätze per 30.6.2026, über 450 Mio. Lizenzen (Schätzung) | The Register, 30.7.2026 | Medien |
-| Rund 90'000 KI-Songs pro Tag, 1 bis 3 % der Streams | Deezer, 21.7.2026, eigene Zählung | Original |
+| Rund 90'000 KI-Songs pro Tag | Deezer, 21.7.2026, eigene Zählung | Original |
 | 6032 KI-Newsseiten am 10.12.2026, 3006 im März 2026 | NewsGuard, eigene Zählung | Original |
 | Vernehmlassung zu KI-Regeln für Frühling 2027 geplant | Bundesrat, 28.10.2026 | Original |
 | EU: Regeln für Hochrisiko-KI (Anhang III) ab 2.12.2027 | Kanzlei Orrick, 29.7.2026, mit Verweis auf das Amtsblatt | Fachleute |
-| 82 Pflichtmeldungen im November 2026, 101 in den ersten zwei Dezemberwochen, früher rund 40 pro Monat | BACS, 16.12.2026 | Original |
 | Arbeitslosigkeit in stark betroffenen Berufen 44 % stärker gestiegen | siehe Abschnitt 7 | Original |
 
 Offen: Prognose 3 misst eine Frage in den eigenen Kursen. Sie muss 2027 in allen Kursen gleich gestellt werden, sonst gilt sie als nicht messbar.

@@ -2,7 +2,7 @@
 
 .pg .e27-hero h1 { max-width: 13ch; }
 .pg-nb { white-space: nowrap; }
-#shutdown { scroll-margin-top: 6rem; }
+#shutdown, #agi { scroll-margin-top: 6rem; }
 
 /* Urteil: Zeichen und Wort, die Farbe trägt nie allein */
 .pg-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: var(--fs-small); line-height: 1.35; font-weight: 650; color: var(--c-text); }
