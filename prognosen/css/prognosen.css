@@ -2,7 +2,7 @@
 
 .pg .e27-hero h1 { max-width: 13ch; }
 .pg-nb { white-space: nowrap; }
-#shutdown, #agi { scroll-margin-top: 6rem; }
+#shutdown { scroll-margin-top: 6rem; }
 
 /* Urteil: Zeichen und Wort, die Farbe trägt nie allein */
 .pg-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: var(--fs-small); line-height: 1.35; font-weight: 650; color: var(--c-text); }
@@ -45,9 +45,15 @@
 .pg-card dl { display: grid; gap: var(--sp-4) var(--sp-5); margin-top: var(--sp-5); padding: var(--sp-4) var(--sp-5); background: var(--c-surface); }
 .pg-card dt { font-size: var(--fs-small); font-weight: 600; color: var(--c-text-3); }
 .pg-card dd { margin: 0.2rem 0 0; font-size: 1rem; line-height: 1.45; color: var(--c-text); }
+.pg-card dd + dd { margin-top: var(--sp-4); }
 .pg-card dd b { font-size: 1.3125rem; line-height: 1.2; }
 .pg-bar { display: block; height: 6px; margin-top: 0.5rem; border-radius: 3px; background: linear-gradient(90deg, var(--c-accent) var(--p), var(--c-line-strong) var(--p)); }
-@media (min-width: 42rem) { .pg-card dl { grid-template-columns: 1fr 1fr 6.5rem; } }
+@media (min-width: 42rem) {
+    .pg-card dl { grid-template-columns: 1fr 1fr 6.5rem; }
+    /* Zwei Messwerte: Heute und Ziel stehen auf gleicher Höhe */
+    .pg-card--2 dl { grid-template-rows: auto auto auto; row-gap: 0; }
+    .pg-card--2 dl > div { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+}
 
 /* Kosten: Hinweis neben den Prognosen */
 .pg-note { margin-top: var(--sp-8); padding: var(--sp-5); border: 1px solid var(--c-line-strong); }

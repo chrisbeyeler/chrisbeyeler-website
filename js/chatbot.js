@@ -73,7 +73,7 @@ const FAQ_DATABASE = {
     },
     'prognosen': {
         keywords: ['prognose', 'forecast', 'voraussage', 'vorhersage', 'faktencheck', 'ki-winter', ' agi'],
-        answer: 'Ich prüfe meine eigenen Prognosen. Beim KI-Winter 2025 lag ich gründlich daneben. Für 2027 sage ich: Es kommt der Sturm, KI kommt überall gleichzeitig an. Meine 10 Prognosen mit Messlatte und Chance findest du auf chrisbeyeler.ch/prognosen/. Im Dezember 2027 trage ich ein, was eingetroffen ist.'
+        answer: 'Ich prüfe meine eigenen Prognosen. Beim KI-Winter 2025 lag ich gründlich daneben. Für 2027 sage ich: Es kommt der Sturm, KI kommt überall gleichzeitig an. Meine 8 Prognosen mit Messlatte und Chance findest du auf chrisbeyeler.ch/prognosen/. Im Dezember 2027 trage ich ein, was eingetroffen ist.'
     },
     'medien': {
         keywords: ['medien', 'presse', 'interview', 'srf', 'zeitung', 'pressekit', 'foto'],

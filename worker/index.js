@@ -151,10 +151,11 @@ Empfehlungen: eine nervige Arbeit der KI beschreiben und mit erfundenen Daten ba
 Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
 Volltext: chrisbeyeler.ch/essay/2027/
 
-"Meine KI-Prognosen im Faktencheck" (30. Dezember 2026). Ich pruefe meine Aussagen seit 2024 und gebe pro Jahr bis 2031 einen Forecast ab.
+"Meine KI-Prognosen im Faktencheck" (30. Dezember 2026). Ich pruefe meine Aussagen seit 2024 und gebe pro Jahr bis 2029 einen Forecast ab.
 Bilanz von 11 Aussagen: 1 eingetroffen, 4 teilweise, 3 falsch, 2 offen, 1 nicht messbar. Der KI-Winter 2025 war falsch.
-2027: Es kommt der Sturm, KI kommt ueberall gleichzeitig an. 10 Prognosen mit Startwert, Messlatte und Chance, zum Beispiel: Tempo verzehnfacht sich (60 Prozent), Agenten ersetzen ganze Stellen und zum Teil kleinere Abteilungen (55), neue Softwarefirmen fordern die Grossen heraus (60), KI loest nicht alle Probleme (80), Agenten reden mit Agenten (70), Falschmeldungen nehmen zu (75), Entwurf fuer KI-Regeln in der Schweiz (90).
-AGI: Dazu gebe ich fuer 2027 keine Prognose ab. Mein Begriff fuer KI bleibt "kognitive Imitation".
+2027: Es kommt der Sturm, KI kommt ueberall gleichzeitig an. 8 Prognosen mit Startwert, Messlatte und Chance, zum Beispiel: Tempo verzehnfacht sich und ueberfordert mehr Menschen (40 Prozent), Agenten ersetzen ganze Stellen und zum Teil kleinere Abteilungen (40), neue Softwarefirmen fordern die Grossen heraus (60), KI loest nicht alle Probleme, etwa die Gesundheitskosten (80), Agenten reden mit Agenten (70), Content-Inflation und Falschmeldungen steigen (75), Entwurf fuer KI-Regeln in der Schweiz (90).
+Langfristig: 2028 bereitet der KI-Agent die MWST vor, 2029 erledigt KI fast alles am Computer. Digitaler Shutdown vielleicht schon im ersten Quartal 2027, persoenliche Einschaetzung ohne sicheres Datum. Bei Fragen dazu ruhig bleiben und auf Notvorrat und Notfallplan des Bundes verweisen.
+AGI: Dazu gebe ich keine Prognose ab. Mein Begriff fuer KI bleibt "kognitive Imitation".
 Kosten: Abo mit Kontingent, die API ist den meisten zu teuer.
 Volltext: chrisbeyeler.ch/prognosen/
 

@@ -182,11 +182,12 @@ Spalte «Art» wie in Abschnitt 7. Die Chancen in Prozent und die Messlatten sin
 |---|---|
 | «KI Überall», «AI wird uns enttäuschen», «VR Durchbruch», «User Interfaces werden überflüssig», «3D Druck», «Arbeitswelt 5.0» | Folien «Was die Zukunft bringen wird.», 28.2.2024 |
 | «Im Jahr 2025 wird uns der KI-Winter hart treffen», administrative Rollen «ohne Vertiefung» | Video auf LinkedIn, 17.12.2024 |
-| «AGI ist und bleibt Theorie», «2030? Wir werden es sehen.», «kognitive Imitation» | Handout «The State of AI», 18.2.2025 |
+| «kognitive Imitation» | Handout «The State of AI», 18.2.2025 |
 | «KI ergänzt dich. Sie ersetzt dich nicht.», «AI-Operations-Manager:innen» | Essay 2025 |
 | «2026 dreht sich alles um Integration, Automatisierung und messbare Resultate», «KMU erkennen 2026 …», KI werde 2026 überschätzt | Antworten für den topsoft Trendkompass 2026, November 2025 |
+| Gesundheitskosten: Versuch im Oktober 2026 mit Rechnungsprüfung, Berichten und Administration, ohne saubere Daten und passende Tarife kommt nichts an | Rückblick, 2.12.2026 |
 | Winter, Sommer, Sturm. «Ich habe mich geirrt, und zwar gründlich.» | Rückblick, 2.12.2026 |
-| MWST-Agent am 27.10.2028, Bilanz in fünf Jahren | Treuhandtagung, Oktober 2026 |
+| MWST-Agent am 27.10.2028 | Treuhandtagung, Oktober 2026 |
 | «Bis 2029 erledigt KI fast alles, was wir am Computer tun», 2027 eine Woche, 2029 ein Monat | Forum Berufslehre+, 5.11.2026 |
 
 ### Zahlen
@@ -195,6 +196,7 @@ Spalte «Art» wie in Abschnitt 7. Die Chancen in Prozent und die Messlatten sin
 |---|---|---|
 | KI-Nutzung 40 % (2024), 60 % (2025), 80 % (2026) der Internetnutzenden von 15 bis 75 Jahren | IGEM-Digimonitor, SRF 25.8.2026 und Netzwoche 26.8.2025 | Medien |
 | 56 % der CEOs ohne klaren finanziellen Nutzen, 4454 Befragte in 95 Ländern | PwC Global CEO Survey, Mitteilung vom 20.1.2026 (über AAP, die Seite von PwC war nicht abrufbar) | Original |
+| Krankenkassenprämien 2027 im Schnitt plus 5,0 % | Bund, Medienmitteilung vom 29.9.2026 | Original |
 | VR- und AR-Headsets im 3. Quartal 2026: minus 21,8 % zum Vorjahr, Brillen mit Display im Plus | IDC, Stand 18.12.2026 | Original |
 | Höchster geprüfter Wert 27 Stunden bei 50 % Erfolg, Verdoppelung alle 3,6 Monate (2,08 bis 4,94) | METR, 20.11.2026. Der Faktor 10 pro Jahr ist daraus gerechnet | Original |
 | 24 % kommen beim Tempo der Digitalisierung nicht mehr mit, 1278 Befragte | DigitalBarometer 2026, Moneycab und Netzwoche. Die Frage betrifft die Digitalisierung allgemein | Medien |
@@ -212,4 +214,6 @@ Spalte «Art» wie in Abschnitt 7. Die Chancen in Prozent und die Messlatten sin
 | EU: Regeln für Hochrisiko-KI (Anhang III) ab 2.12.2027 | Kanzlei Orrick, 29.7.2026, mit Verweis auf das Amtsblatt | Fachleute |
 | Arbeitslosigkeit in stark betroffenen Berufen 44 % stärker gestiegen | siehe Abschnitt 7 | Original |
 
-Offen: Prognose 3 misst eine Frage in den eigenen Kursen. Sie muss 2027 in allen Kursen gleich gestellt werden, sonst gilt sie als nicht messbar.
+Der Shutdown «vielleicht sogar schon im ersten Quartal 2027» ist eine persönliche Einschätzung des Auftraggebers vom 30.12.2026 ohne externe Quelle.
+
+Offen: Prognose 2 misst unter anderem eine Frage in den eigenen Kursen. Sie muss 2027 in allen Kursen gleich gestellt werden, sonst gilt dieser Messwert als nicht messbar.
