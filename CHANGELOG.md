@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30 — Chatbot: alle 8 Prognosen, Haltung zu Arbeitsstellen, Umlaute
+
+- `worker/index.js`: Prognose 6 (neue Oberflächen, 85 %) ergänzt, der Chatbot kennt jetzt alle 8 Prognosen für 2027
+- Neuer Abschnitt zur Haltung bei Arbeitsstellen, passend zu Prognose 2 und zum Rückblick auf der Prognosen-Seite. Zwei ältere Sätze mit der gegenteiligen Aussage entfernt
+- Wissen und Meldungen des Workers mit Umlauten geschrieben, dazu eine Antwortregel. Der Worker muss separat ausgerollt werden
+
 ## 2026-12-30 — Neue Seite «Meine KI-Prognosen im Faktencheck»
 
 - Neue Seite `prognosen/`: ein Forecast pro Jahr von 2024 bis 2029, daneben was daraus wurde. 11 eigene Aussagen aus den Jahren 2024 bis 2026 sind geprüft
