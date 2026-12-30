@@ -151,6 +151,13 @@ Empfehlungen: eine nervige Arbeit der KI beschreiben und mit erfundenen Daten ba
 Persoenliche Prognose: In den naechsten Jahren faellt ein Teil der digitalen Infrastruktur fuer ein paar Tage aus (digitaler Shutdown, ohne Datum).
 Volltext: chrisbeyeler.ch/essay/2027/
 
+"Meine KI-Prognosen im Faktencheck" (30. Dezember 2026). Ich pruefe meine Aussagen seit 2024 und gebe pro Jahr bis 2031 einen Forecast ab.
+Bilanz von 11 Aussagen: 1 eingetroffen, 4 teilweise, 3 falsch, 2 offen, 1 nicht messbar. Der KI-Winter 2025 war falsch.
+2027: Es kommt der Sturm, KI kommt ueberall gleichzeitig an. 17 Prognosen mit Startwert, Messlatte und Chance, zum Beispiel: Tempo verzehnfacht sich (60 Prozent), Agenten ersetzen ganze Stellen und zum Teil kleinere Abteilungen (55), neue Softwarefirmen fordern die Grossen heraus (60), KI loest nicht alle Probleme (80), Agenten reden mit Agenten (70), Falschmeldungen nehmen zu (75), Entwurf fuer KI-Regeln in der Schweiz (90).
+AGI: Vielleicht haben wir sie schon, ohne es zu wissen. Mein Begriff bleibt "kognitive Imitation".
+Kosten: Abo mit Kontingent, die API ist den meisten zu teuer.
+Volltext: chrisbeyeler.ch/prognosen/
+
 "Gestalte deine Zukunft mit KI" (2025), ein Manifest fuer bewussten KI-Umgang.
 Kernbotschaft: Nicht Angst, nicht blinder Hype, sondern kritisches Denken und aktives Handeln.
 Volltext: chrisbeyeler.ch/essay/2025/

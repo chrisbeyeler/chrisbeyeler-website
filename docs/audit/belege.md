@@ -171,3 +171,48 @@ Eigene Angaben des Auftraggebers ohne externe Quelle: falsche Mail eines Agenten
 Erfundene Beispiele im Text: Frau Meier mit der Rechnung per Post und die neue Kollegin mit dem Generalschlüssel.
 
 Korrigiert im Essay 2025 am 28.12.2026: Wirtschaftspotenzial nach PwC 15,7 Billionen USD (vorher «Mrd.»), Schluss nennt swissAI (vorher «KImpact»).
+
+## 8. Belege zu den KI-Prognosen (Stand 30. Dezember 2026)
+
+Spalte «Art» wie in Abschnitt 7. Die Chancen in Prozent und die Messlatten sind ein Vorschlag aus der Ausarbeitung und bis zur Freigabe durch den Auftraggeber unbestätigt.
+
+### Eigene Aussagen 2024 bis 2026
+
+| Aussage | Fundstelle |
+|---|---|
+| «KI Überall», «AI wird uns enttäuschen», «VR Durchbruch», «User Interfaces werden überflüssig», «3D Druck», «Arbeitswelt 5.0» | Folien «Was die Zukunft bringen wird.», 28.2.2024 |
+| «Im Jahr 2025 wird uns der KI-Winter hart treffen», administrative Rollen «ohne Vertiefung» | Video auf LinkedIn, 17.12.2024 |
+| «AGI ist und bleibt Theorie», «2030? Wir werden es sehen.», «kognitive Imitation» | Handout «The State of AI», 18.2.2025 |
+| «KI ergänzt dich. Sie ersetzt dich nicht.», «AI-Operations-Manager:innen» | Essay 2025 |
+| «2026 dreht sich alles um Integration, Automatisierung und messbare Resultate», «KMU erkennen 2026 …», KI werde 2026 überschätzt | Antworten für den topsoft Trendkompass 2026, November 2025 |
+| Winter, Sommer, Sturm. «Ich habe mich geirrt, und zwar gründlich.» | Rückblick, 2.12.2026 |
+| MWST-Agent am 27.10.2028, Bilanz in fünf Jahren | Treuhandtagung, Oktober 2026 |
+| «Bis 2029 erledigt KI fast alles, was wir am Computer tun», 2027 eine Woche, 2029 ein Monat | Forum Berufslehre+, 5.11.2026 |
+
+### Zahlen
+
+| Aussage | Quelle | Art |
+|---|---|---|
+| KI-Nutzung 40 % (2024), 60 % (2025), 80 % (2026) der Internetnutzenden von 15 bis 75 Jahren | IGEM-Digimonitor, SRF 25.8.2026 und Netzwoche 26.8.2025 | Medien |
+| 56 % der CEOs ohne klaren finanziellen Nutzen, 4454 Befragte in 95 Ländern | PwC Global CEO Survey, Mitteilung vom 20.1.2026 (über AAP, die Seite von PwC war nicht abrufbar) | Original |
+| VR- und AR-Headsets im 3. Quartal 2026: minus 21,8 % zum Vorjahr, Brillen mit Display im Plus | IDC, Stand 18.12.2026 | Original |
+| Höchster geprüfter Wert 27 Stunden bei 50 % Erfolg, Verdoppelung alle 3,6 Monate (2,08 bis 4,94) | METR, 20.11.2026. Der Faktor 10 pro Jahr ist daraus gerechnet | Original |
+| 24 % kommen beim Tempo der Digitalisierung nicht mehr mit, 1278 Befragte | DigitalBarometer 2026, Moneycab und Netzwoche. Die Frage betrifft die Digitalisierung allgemein | Medien |
+| 66 % verlassen sich bei der Arbeit auf KI-Resultate, ohne sie zu prüfen, über 48'000 Befragte in 47 Ländern | Universität Melbourne und KPMG, 2025 | Original |
+| 35 % der KMU bauen KI bewusst in Abläufe ein, 12 % rechnen damit, künftig auf Personal verzichten zu können | AXA KMU-Arbeitsmarktstudie, 15.9.2026, 336 KMU. Die Mitteilung nennt auch «jedes neunte», die Seite nimmt die 12 % aus dem Text | Original |
+| Anteil Juniorstellen minus 32 % | KI-Report von jobs.ch, Netzwoche, 24.6.2026. Herstellerstudie, Vergleich mit der Zeit vor der generativen KI | Medien |
+| 3,1 % Arbeitslose bei den 15- bis 24-Jährigen im November 2026 | Seco, 7.12.2026 | Original |
+| Cursor: Gründung 2022, 3 Mrd. Dollar Umsatz aufs Jahr gerechnet im Frühling 2026, Kauf durch SpaceX für 60 Mrd. im August 2026 | Wikipedia (englisch) mit Verweis auf Bloomberg und SpaceX | Medien |
+| Lovable über 600 Mio. Dollar | Founderland, 1.11.2026, Angabe aus der Firma | Medien |
+| Galaxus: KI-Assistenten suchen und vergleichen, kaufen können sie nicht | Netzwoche, 11.11.2026 | Medien |
+| Gemini bedient Apps am Handy, Start in den USA und Südkorea als Beta | Android Developers Blog, 25.2.2026. Ob Europa bis Ende 2026 dazukam, ist nicht belegt | Original |
+| Rund 560'000 neue Apps im 1. Halbjahr 2026, rund 600'000 im Jahr 2025 | Sensor Tower, 9to5Mac, 20.7.2026 | Medien |
+| Über 30 Mio. bezahlte Copilot-Plätze per 30.6.2026, über 450 Mio. Lizenzen (Schätzung) | The Register, 30.7.2026 | Medien |
+| Rund 90'000 KI-Songs pro Tag, 1 bis 3 % der Streams | Deezer, 21.7.2026, eigene Zählung | Original |
+| 6032 KI-Newsseiten am 10.12.2026, 3006 im März 2026 | NewsGuard, eigene Zählung | Original |
+| Vernehmlassung zu KI-Regeln für Frühling 2027 geplant | Bundesrat, 28.10.2026 | Original |
+| EU: Regeln für Hochrisiko-KI (Anhang III) ab 2.12.2027 | Kanzlei Orrick, 29.7.2026, mit Verweis auf das Amtsblatt | Fachleute |
+| 82 Pflichtmeldungen im November 2026, 101 in den ersten zwei Dezemberwochen, früher rund 40 pro Monat | BACS, 16.12.2026 | Original |
+| Arbeitslosigkeit in stark betroffenen Berufen 44 % stärker gestiegen | siehe Abschnitt 7 | Original |
+
+Offen: Prognose 3 misst eine Frage in den eigenen Kursen. Sie muss 2027 in allen Kursen gleich gestellt werden, sonst gilt sie als nicht messbar.

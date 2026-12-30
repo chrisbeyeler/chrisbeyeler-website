@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-30 — Neue Seite «Meine KI-Prognosen im Faktencheck»
+
+- Neue Seite `prognosen/`: ein Forecast pro Jahr von 2024 bis 2031, daneben was daraus wurde. 11 eigene Aussagen aus den Jahren 2024 bis 2026 sind geprüft
+- 17 Prognosen für 2027, jede mit Startwert, Messlatte und Chance in Prozent. Nächste Prüfung im Dezember 2027
+- Langfristig: MWST-Agent (2028), Computerarbeit (2029), AGI (2030), Bilanz (2031), digitaler Shutdown ohne Datum
+- Design und JS vom Essay 2027, dazu `prognosen/css/prognosen.css`. Der Teilen-Knopf in `essay/2027/js/essay.js` übernimmt neu den Titel der jeweiligen Seite
+- Startseite: Knopf «Meine KI-Prognosen» in der Essay-Sektion. Essay 2027: Link im Kapitel zum Shutdown
+- Sitemap, `llms.txt`, `llms-full.txt`, Chatbot-Antwort und Worker-Prompt ergänzt. Der Worker muss separat ausgerollt werden
+- Belege in `docs/audit/belege.md`, Abschnitt 8
+
 ## 2026-12-29 — Neuer Abschnitt «Orte» auf der Startseite
 
 - Startseite: neuer Abschnitt `#orte` zwischen «Stimmen» und «Über mich», Titel «Keynote Speaker für KI in Bern, Basel und Zürich», kurzer Text und Button zur Anfrage. Ziel: bei Suchen wie «keynote speaker bern» und «keynote speaker basel» besser gefunden werden

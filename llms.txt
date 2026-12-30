@@ -69,6 +69,7 @@ Formate: Keynote (typisch 30–60 Minuten), Workshop (Halb- oder Ganztag), Moder
 - English profile (AI keynote speaker, AI expert): https://chrisbeyeler.ch/en/
 - Vollständiges Profil: https://chrisbeyeler.ch/llms-full.txt
 - Essay 2027, «Schütze, was du gestaltest» (Gestalten mit KI, eigene Projekte, günstig gewordenes Hacken, Prüfungen mit KI und Human in the Loop, Souveränität, Plan für 5 Arbeitstage im Büro): https://chrisbeyeler.ch/essay/2027/
+- KI-Prognosen im Faktencheck (Forecast pro Jahr von 2024 bis 2031, Prüfung der eigenen Aussagen, 17 Prognosen für 2027 mit Startwert, Messlatte und Chance): https://chrisbeyeler.ch/prognosen/
 - Essay 2025, «Gestalte deine Zukunft mit KI»: https://chrisbeyeler.ch/essay/2025/
 - Pressekit (Fotos, Bio, Kurz-CV): https://chrisbeyeler.ch/assets/pressekit/
 - Pressekit, Langbiografie: https://chrisbeyeler.ch/assets/pressekit/bio-lang.txt

@@ -1,4 +1,4 @@
-/* Essay 2027: aktives Kapitel im Verzeichnis, Prompt kopieren, teilen. Ohne JS bleibt der Text vollständig lesbar. */
+/* Essay 2027 und Prognosen: aktives Kapitel im Verzeichnis, Prompt kopieren, teilen. Ohne JS bleibt der Text vollständig lesbar. */
 (function () {
     'use strict';
 
@@ -52,7 +52,7 @@
         share.hidden = false;
         share.setAttribute('aria-live', 'polite');
         share.addEventListener('click', function () {
-            if (navigator.share) navigator.share({ title: 'Schütze, was du gestaltest', url: url }).catch(function () {});
+            if (navigator.share) navigator.share({ title: document.querySelector('h1').textContent.trim(), url: url }).catch(function () {});
             else copy(url, share, 'Link kopiert');
         });
     }
